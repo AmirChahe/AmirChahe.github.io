@@ -15,6 +15,7 @@ Every push to `main` runs the **Deploy site** GitHub Action, which builds the si
 | Publications                    | `_bibliography/papers.bib` (thumbnails in `assets/img/publication_preview/`)  |
 | Publication project pages       | `_pages/publications/<slug>.md` (figures in `assets/img/publications/<slug>/`) |
 | Posters                         | `assets/pdf/posters/` (linked with the `poster` field in `papers.bib`)        |
+| Talk slides                     | `assets/pdf/slides/` (linked with the `slides` field in `papers.bib`)         |
 | News on the home page           | add a file to `_news/` (copy an existing one and change `date` and the text)  |
 | Web CV (`/cv/`)                 | `_data/cv.yml`                                                                |
 | Downloadable CV PDF             | `assets/pdf/Amirhosein_Chahe_CV.pdf`                                          |
