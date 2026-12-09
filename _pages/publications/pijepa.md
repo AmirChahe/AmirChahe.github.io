@@ -70,7 +70,7 @@ We compare four planners on the CAST validation set: the reactive **Octo** polic
 <table class="pub-table">
   <thead>
     <tr><th rowspan="2">Method</th><th colspan="4">DINOv2 ViT-S</th><th colspan="4">V-JEPA-2 ViT-L</th></tr>
-    <tr><th>ATE XY RMSE (m)</th><th>ATE XY mean (m)</th><th>ATE XY final (m)</th><th>ATE heading RMSE (&deg;)</th><th>ATE XY RMSE (m)</th><th>ATE XY mean (m)</th><th>ATE XY final (m)</th><th>ATE heading RMSE (&deg;)</th></tr>
+    <tr><th>RMSE</th><th>Mean</th><th>Final</th><th>Hdg (&deg;)</th><th>RMSE</th><th>Mean</th><th>Final</th><th>Hdg (&deg;)</th></tr>
   </thead>
   <tbody>
     <tr><td>Octo</td><td>1.98</td><td>1.65</td><td>3.19</td><td>20.08</td><td>1.72</td><td>1.36</td><td>3.02</td><td><strong>18.72</strong></td></tr>
@@ -78,7 +78,7 @@ We compare four planners on the CAST validation set: the reactive **Octo** polic
     <tr><td>Octo-WM</td><td>1.80</td><td>1.43</td><td>3.15</td><td>22.16</td><td>1.67</td><td>1.35</td><td><strong>2.87</strong></td><td>20.63</td></tr>
     <tr class="ours"><td>PiJEPA (ours)</td><td><strong>1.78</strong></td><td><strong>1.42</strong></td><td><strong>3.12</strong></td><td>19.89</td><td><strong>1.65</strong></td><td><strong>1.32</strong></td><td>2.88</td><td>19.13</td></tr>
   </tbody>
-  <caption>Absolute trajectory error on CAST validation episodes; lower is better, best in bold. The paper also reports relative pose error.</caption>
+  <caption>Absolute trajectory error (ATE) on CAST validation episodes: RMSE, mean and final position error in meters, and heading RMSE in degrees. Lower is better; best in bold. The paper also reports relative pose error.</caption>
 </table>
 </div>
 

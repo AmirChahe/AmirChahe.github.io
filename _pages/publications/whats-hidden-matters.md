@@ -79,8 +79,10 @@ The work has three parts:
 Planning KL-divergence measures how differently the ego vehicle would plan if it only saw the visible objects instead of all the objects in the scene, visible and hidden:
 
 $$
-\mathrm{PKL}(\mathcal{V}) = D_{\mathrm{KL}}\big(\, p(\text{trajectory} \mid \text{all agents}) \;\big\Vert\; p(\text{trajectory} \mid \text{visible agents } \mathcal{V}) \,\big)
+\mathrm{PKL}(\mathcal{V}) = D_{\mathrm{KL}}\big(\, p(\tau \mid \text{all agents}) \;\big\Vert\; p(\tau \mid \mathcal{V}) \,\big)
 $$
+
+where $$\tau$$ is the ego trajectory and $$\mathcal{V}$$ the set of visible agents.
 
 The **planning gain** of a hidden agent $$h_i$$ is how much revealing it reduces that divergence, which gives a natural importance ranking that ties perception directly to planning:
 
@@ -132,7 +134,7 @@ Every answer is one structured JSON record per timestep, so it is both interpret
 
 Fine-tuning on our PKL-guided data improves **every** model, with gains of 47% to 480% from task-specific training. Models learn to infer intentions from partial visual evidence, with a gain of +0.34 in action prediction. And efficiency beats scale: a fine-tuned 3B model outperforms the zero-shot 72B model.
 
-<div>
+<div class="pub-figure-medium">
 {% include figure.liquid path="assets/img/publications/whats-hidden-matters/main_results.png" class="img-fluid rounded z-depth-1 pub-figure-white" zoomable=true alt="Bar chart of average accuracy for zero-shot and fine-tuned VLMs" caption="Average accuracy over the 7 categorical fields, zero-shot (grey) versus fine-tuned on our data (blue). The dashed line is zero-shot Qwen2.5-VL-72B." %}
 </div>
 
