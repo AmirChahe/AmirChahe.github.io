@@ -207,8 +207,19 @@
     padding-top: 0.7rem;
   }
   .pub-page table.pub-table tr.ours td {
-    background: var(--global-card-bg-color);
+    background: color-mix(in srgb, var(--global-theme-color) 9%, transparent);
+  }
+  .pub-page table.pub-table tr.ours td:first-child {
     font-weight: 600;
+  }
+  .pub-page mjx-container[display="true"] {
+    overflow-x: auto;
+    overflow-y: hidden;
+    max-width: 100%;
+  }
+  .pub-page .pub-figure-medium {
+    max-width: 640px;
+    margin: 0 auto;
   }
   .pub-page table.pub-table caption {
     caption-side: bottom;
