@@ -1,0 +1,389 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Query3D: LLM-Powered Open-Vocabulary Scene Segmentation with Language Embedded 3D Gaussians | Amirhosein Chahe </title> <meta name="author" content="Amirhosein Chahe"> <meta name="description" content="Project page for Query3D (WACV 2025 LLVM-AD Workshop, Best Paper Award): LLM-generated query phrases for open-vocabulary 3D scene segmentation with Language Embedded 3D Gaussians in autonomous driving."> <meta name="keywords" content="Amirhosein Chahe, world models, model-based planning, vision-language models, autonomous driving, robot navigation, robotics, Drexel University"> <meta property="og:site_name" content="Amirhosein Chahe"> <meta property="og:type" content="website"> <meta property="og:title" content="Amirhosein Chahe | Query3D: LLM-Powered Open-Vocabulary Scene Segmentation with Language Embedded 3D Gaussians"> <meta property="og:url" content="https://amirchahe.github.io/publications/query3d/"> <meta property="og:description" content="Project page for Query3D (WACV 2025 LLVM-AD Workshop, Best Paper Award): LLM-generated query phrases for open-vocabulary 3D scene segmentation with Language Embedded 3D Gaussians in autonomous driving."> <meta property="og:image" content="https://amirchahe.github.io/assets/img/prof_pic.jpg"> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Query3D: LLM-Powered Open-Vocabulary Scene Segmentation with Language Embedded 3D Gaussians"> <meta name="twitter:description" content="Project page for Query3D (WACV 2025 LLVM-AD Workshop, Best Paper Award): LLM-generated query phrases for open-vocabulary 3D scene segmentation with Language Embedded 3D Gaussians in autonomous driving."> <meta name="twitter:image" content="https://amirchahe.github.io/assets/img/prof_pic.jpg"> <script type="application/ld+json">
+    {
+        "author":
+        {
+            "@type": "Person",
+            "name": "Amirhosein Chahe"
+        },
+        "url": "https://amirchahe.github.io/publications/query3d/",
+        "@type": "WebSite",
+        "description": "Project page for Query3D (WACV 2025 LLVM-AD Workshop, Best Paper Award): LLM-generated query phrases for open-vocabulary 3D scene segmentation with Language Embedded 3D Gaussians in autonomous driving.",
+        "headline": "Query3D: LLM-Powered Open-Vocabulary Scene Segmentation with Language Embedded 3D Gaussians",
+        
+        "sameAs": ["https://scholar.google.com/citations?user=MeK_1LUAAAAJ","https://github.com/AmirhoseinCh","https://www.linkedin.com/in/amirhoseinchahe",null],
+        
+        "name": "Amirhosein Chahe",
+        "@context": "https://schema.org"
+    }
+  </script> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%A4%96&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://amirchahe.github.io/publications/query3d/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Amirhosein</span> Chahe </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item active"> <a class="nav-link" href="/publications/">publications <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <style>
+  .pub-page .pub-header {
+    text-align: center;
+    margin-bottom: 2.25rem;
+  }
+  .pub-page .pub-badge {
+    display: inline-block;
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 0.25rem 0.7rem;
+    border-radius: 0.3rem;
+    margin-bottom: 0.9rem;
+  }
+  .pub-page .pub-title {
+    font-size: 2rem;
+    line-height: 1.25;
+    font-weight: 600;
+    margin: 0 auto 0.9rem;
+    max-width: 52rem;
+  }
+  .pub-page .pub-authors {
+    font-size: 1.05rem;
+    margin-bottom: 0.25rem;
+  }
+  .pub-page .pub-authors .me {
+    border-bottom: 1px solid currentColor;
+  }
+  .pub-page .pub-affiliations,
+  .pub-page .pub-venue {
+    color: var(--global-text-color-light);
+    font-size: 0.92rem;
+    margin-bottom: 0.2rem;
+  }
+  .pub-page .pub-venue {
+    font-style: italic;
+  }
+  .pub-page .pub-award {
+    display: inline-block;
+    margin-top: 0.6rem;
+    padding: 0.3rem 0.8rem;
+    border: 1px solid var(--global-highlight-color, #b5651d);
+    border-radius: 2rem;
+    font-weight: 600;
+    font-size: 0.92rem;
+  }
+  .pub-page .pub-links {
+    margin-top: 1.1rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  .pub-page .pub-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--global-text-color);
+    border: 1px solid var(--global-text-color);
+    border-radius: 2rem;
+    padding: 0.3rem 0.95rem;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+  .pub-page .pub-links a:hover {
+    color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+  }
+  .pub-page .pub-tldr {
+    background: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.5rem;
+    padding: 1rem 1.25rem;
+    margin: 0 0 2rem;
+    font-size: 1.02rem;
+  }
+  .pub-page .pub-tldr strong:first-child {
+    color: var(--global-theme-color);
+  }
+  .pub-page article h2 {
+    font-size: 1.45rem;
+    font-weight: 600;
+    margin-top: 2.5rem;
+    margin-bottom: 0.9rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+  .pub-page article h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+  }
+  .pub-page figure {
+    margin: 1.25rem 0;
+  }
+  .pub-page figure img,
+  .pub-page figure video {
+    max-width: 100%;
+    height: auto;
+  }
+  .pub-page img.pub-figure-white {
+    background: #fff;
+  }
+  .pub-page .caption,
+  .pub-page figcaption {
+    color: var(--global-text-color-light);
+    font-size: 0.875rem;
+    text-align: center;
+    margin-top: 0.5rem;
+  }
+  .pub-page .pub-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+  .pub-page .pub-row > * {
+    flex: 1 1 260px;
+    min-width: 0;
+  }
+  .pub-page .pub-row > .pub-narrow {
+    flex: 0 1 300px;
+  }
+  .pub-page .pub-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 1.5rem 0;
+  }
+  .pub-page .pub-stat {
+    flex: 1 1 150px;
+    text-align: center;
+    padding: 1rem 0.5rem;
+    background: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.5rem;
+  }
+  .pub-page .pub-stat .num {
+    display: block;
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--global-theme-color);
+  }
+  .pub-page .pub-stat .label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+    margin-top: 0.35rem;
+  }
+  .pub-page .pub-table-wrap {
+    overflow-x: auto;
+    margin: 1.25rem 0;
+  }
+  .pub-page table.pub-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 0.88rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .pub-page table.pub-table th,
+  .pub-page table.pub-table td {
+    padding: 0.35rem 0.6rem;
+    border-bottom: 1px solid var(--global-divider-color);
+    text-align: center;
+    white-space: nowrap;
+  }
+  .pub-page table.pub-table th:first-child,
+  .pub-page table.pub-table td:first-child {
+    text-align: left;
+  }
+  .pub-page table.pub-table thead th {
+    border-bottom: 2px solid var(--global-text-color-light);
+    font-weight: 600;
+  }
+  .pub-page table.pub-table thead tr + tr th:first-child {
+    text-align: center;
+  }
+  .pub-page table.pub-table tr.group td {
+    font-weight: 600;
+    font-style: italic;
+    color: var(--global-text-color-light);
+    padding-top: 0.7rem;
+  }
+  .pub-page table.pub-table tr.ours td {
+    background: var(--global-card-bg-color);
+    font-weight: 600;
+  }
+  .pub-page table.pub-table caption {
+    caption-side: bottom;
+    color: var(--global-text-color-light);
+    font-size: 0.85rem;
+    text-align: center;
+    padding-top: 0.5rem;
+  }
+  .pub-page .pub-video-embed {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    margin: 1.25rem 0 0.5rem;
+  }
+  .pub-page .pub-video-embed iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 0.5rem;
+  }
+  .pub-page .pub-poster-actions {
+    text-align: center;
+    margin-top: 0.75rem;
+  }
+  .pub-page .pub-poster-actions a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--global-text-color);
+    border: 1px solid var(--global-text-color);
+    border-radius: 2rem;
+    padding: 0.3rem 0.95rem;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+  .pub-page .pub-poster-actions a:hover {
+    color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+  }
+  .pub-page .pub-back {
+    margin-top: 2.5rem;
+    font-size: 0.95rem;
+  }
+  @media (max-width: 576px) {
+    .pub-page .pub-title {
+      font-size: 1.55rem;
+    }
+  }
+</style> <div class="post pub-page"> <header class="pub-header"> <span class="pub-badge" style="background-color: #5c4a8a">WACVW 2025</span> <h1 class="pub-title">Query3D: LLM-Powered Open-Vocabulary Scene Segmentation with Language Embedded 3D Gaussians</h1> <p class="pub-authors"><span class="me">Amirhosein Chahe</span>, <a href="https://zhourobotics.github.io/" rel="external nofollow noopener" target="_blank">Lifeng Zhou</a></p> <p class="pub-affiliations">Drexel University, Philadelphia, PA</p> <p class="pub-venue">IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW), LLVM-AD Workshop, 2025</p> <p class="pub-award"><i class="fa-solid fa-trophy"></i> Best Paper Award, LLVM-AD Workshop at WACV 2025</p> <div class="pub-links"> <a href="https://arxiv.org/pdf/2408.03516" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Paper</a> <a href="https://arxiv.org/abs/2408.03516" target="_blank" rel="noopener noreferrer"><i class="ai ai-arxiv"></i> arXiv</a> <a href="https://github.com/Zhourobotics/Query-3DGS-LLM" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a> </div> </header> <div class="pub-tldr"> <strong>TL;DR</strong> Language Embedded 3D Gaussians can segment a driving scene from a text query, but only with short queries and fixed comparison phrases. Query3D lets an LLM turn contextual questions into the right query, helping and canonical phrases, and shows that small fine-tuned LLMs come close to GPT-3.5 Turbo for on-device use.</div> <article> <h2 id="overview">Overview</h2> <ul> <li>A new approach that combines <strong>Language Embedded 3D Gaussians</strong> (LE3DGS) with <strong>large language models</strong> for open-vocabulary scene querying in autonomous driving.</li> <li>LLMs generate <strong>contextual query phrases and helping words</strong> for segmentation and scene interpretation.</li> <li>A <strong>fine-tuning strategy</strong> that lets small LLMs run on the vehicle.</li> </ul> <h2 id="the-problem-with-fixed-phrases">The problem with fixed phrases</h2> <p>LE3DGS embeds a language feature map \(\mathcal{M}\) in the 3D Gaussians. To segment a query such as “traffic signs”, it computes a relevancy score between the query embedding \(p_{\text{quer}}\) and a small set of predefined canonical phrases \(p_{\text{canon}}\) (“object”, “things”, “stuff”, “texture”):</p> \[\text{relevancy} = \min_i \frac{\exp(\mathcal{M} \cdot p_{\text{quer}})}{\exp(\mathcal{M} \cdot p^{i}_{\text{canon}}) + \exp(\mathcal{M} \cdot p_{\text{quer}})}\] <p>This has two limitations. The CLIP text encoder behind it shows <strong>bag-of-words behavior</strong>, losing the relations between words, and it has only about <strong>20 effective tokens</strong>, so long or complex queries do not work.</p> <div> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/publications/query3d/le3dgs_limitation-480.webp 480w,/assets/img/publications/query3d/le3dgs_limitation-800.webp 800w,/assets/img/publications/query3d/le3dgs_limitation-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/publications/query3d/le3dgs_limitation.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" alt="LE3DGS relevancy score with predefined canonical phrases, highlighting unrelated regions for the query traffic signs" data-zoomable="" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> <figcaption class="caption">With predefined canonical phrases, the query "traffic signs" also lights up large unrelated parts of the scene.</figcaption> </figure> </div> <h2 id="llm-powered-query-processing">LLM-powered query processing</h2> <p>LLMs understand the semantic relations between concepts, which addresses the bag-of-words limitation, and they can read long, complicated descriptions and turn them into the right phrases. Given a scene description and an object, the LLM returns the query, up to 3 <strong>helping positives</strong> and up to 6 scene-specific <strong>canonical phrases</strong>. The helping positives are concatenated with the query in the relevancy score:</p> \[\text{relevancy} = \min_i \frac{\exp\big(\mathcal{M} \cdot (p_{\text{quer}} \Vert p_{\text{help}})\big)}{\exp(\mathcal{M} \cdot p^{i}_{\text{canon}}) + \exp\big(\mathcal{M} \cdot (p_{\text{quer}} \Vert p_{\text{help}})\big)}\] <div> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/publications/query3d/llm_query-480.webp 480w,/assets/img/publications/query3d/llm_query-800.webp 800w,/assets/img/publications/query3d/llm_query-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/publications/query3d/llm_query.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" alt="An LLM prompt with scene description and object query producing helping positives and canonical phrases" data-zoomable="" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> <figcaption class="caption">For "traffic signs" on an overcast residential-commercial street, the LLM adds the helping positive "warning signs" and the canonical phrases "cars" and "trees", and the segmentation focuses on the signs.</figcaption> </figure> </div> <h2 id="system-pipeline">System pipeline</h2> <p>The user can ask a high-level, contextual question. In the example below, “Driving through an intersection in an urban area on a sunny day, what objects should the driver pay attention to?”, the LLM picks the relevant objects (cars, traffic lights and pedestrians) and generates the phrases for each. Their relevancy scores against the 3D language field segment every object consistently across camera views.</p> <div> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/publications/query3d/pipeline-480.webp 480w,/assets/img/publications/query3d/pipeline-800.webp 800w,/assets/img/publications/query3d/pipeline-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/publications/query3d/pipeline.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" alt="Query3D pipeline from a contextual question to LLM-generated phrases, relevancy scores and multi-view segmentation" data-zoomable="" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> <figcaption class="caption">Query3D answers a contextual query with cars (yellow), traffic lights (red) and pedestrians (purple) in the left, front and right views of the same 3D scene.</figcaption> </figure> </div> <h2 id="experiments">Experiments</h2> <ul> <li> <strong>Dataset:</strong> with GPT-3.5 Turbo as the expert model, we generate helping positives and canonical phrases for each query object on a subset of the WayveScenes101 dataset.</li> <li> <strong>Fine-tuning:</strong> we fine-tune instruction-tuned Qwen and Llama models on this data with LoRA.</li> <li> <strong>Models:</strong> GPT-3.5 Turbo (expert), Qwen2.5 (0.5B, 1.5B, 3B, 7B) and Llama 3.2 (1B, 3B).</li> </ul> <div> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/publications/query3d/finetuning_qualitative-480.webp 480w,/assets/img/publications/query3d/finetuning_qualitative-800.webp 800w,/assets/img/publications/query3d/finetuning_qualitative-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/publications/query3d/finetuning_qualitative.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" alt="Segmentation results for Qwen and Llama models before and after fine-tuning" data-zoomable="" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> <figcaption class="caption">Segmentation with phrases from each model before (top) and after (bottom) fine-tuning. Fine-tuning improves every model.</figcaption> </figure> </div> <h2 id="results">Results</h2> <p>GPT-3.5 Turbo performs best overall, and with helping positives it reaches an IoU of 0.32, accuracy of 0.94 and precision of 0.50. Fine-tuned small models approach the expert: Qwen2.5-1.5B-Finetuned reaches an IoU of 0.28 and Llama3.2-3B-Finetuned 0.26, clear gains over their instruction-tuned versions. The value of helping positives grows with model scale: larger models write more meaningful helping words, while those from smaller models can hurt segmentation.</p> <div class="pub-table-wrap"> <table class="pub-table"> <thead> <tr> <th rowspan="2">Model</th> <th colspan="4">Without helping positives</th> <th colspan="4">With helping positives</th> </tr> <tr> <th>IoU</th> <th>Acc.</th> <th>Prec.</th> <th>mAP</th> <th>IoU</th> <th>Acc.</th> <th>Prec.</th> <th>mAP</th> </tr> </thead> <tbody> <tr> <td>Qwen2.5-0.5B-Instruct</td> <td>0.16</td> <td>0.68</td> <td>0.22</td> <td>0.42</td> <td>0.08</td> <td>0.75</td> <td>0.13</td> <td>0.32</td> </tr> <tr> <td>Qwen2.5-1.5B-Instruct</td> <td>0.19</td> <td>0.78</td> <td>0.23</td> <td>0.46</td> <td>0.07</td> <td>0.88</td> <td>0.10</td> <td>0.38</td> </tr> <tr> <td>Qwen2.5-3B-Instruct</td> <td>0.18</td> <td>0.75</td> <td>0.24</td> <td>0.47</td> <td>0.05</td> <td>0.77</td> <td>0.15</td> <td>0.34</td> </tr> <tr> <td>Qwen2.5-7B-Instruct</td> <td>0.25</td> <td>0.83</td> <td>0.32</td> <td>0.53</td> <td>0.15</td> <td>0.88</td> <td>0.24</td> <td>0.47</td> </tr> <tr class="ours"> <td>Qwen2.5-0.5B-Finetuned</td> <td>0.17</td> <td>0.86</td> <td>0.24</td> <td>0.51</td> <td>0.15</td> <td>0.87</td> <td>0.22</td> <td>0.42</td> </tr> <tr class="ours"> <td>Qwen2.5-1.5B-Finetuned</td> <td><strong>0.28</strong></td> <td>0.81</td> <td><strong>0.37</strong></td> <td>0.54</td> <td>0.17</td> <td>0.81</td> <td>0.28</td> <td>0.43</td> </tr> <tr class="ours"> <td>Qwen2.5-3B-Finetuned</td> <td>0.27</td> <td>0.86</td> <td>0.35</td> <td><strong>0.56</strong></td> <td>0.17</td> <td>0.86</td> <td>0.24</td> <td>0.45</td> </tr> <tr class="ours"> <td>Qwen2.5-7B-Finetuned</td> <td>0.24</td> <td>0.86</td> <td>0.33</td> <td>0.53</td> <td>0.23</td> <td>0.89</td> <td>0.34</td> <td>0.47</td> </tr> <tr> <td>Llama3.2-1B-Instruct</td> <td>0.18</td> <td>0.71</td> <td>0.20</td> <td>0.46</td> <td>0.16</td> <td>0.73</td> <td>0.19</td> <td>0.42</td> </tr> <tr> <td>Llama3.2-3B-Instruct</td> <td>0.21</td> <td>0.79</td> <td>0.27</td> <td>0.51</td> <td>0.12</td> <td>0.86</td> <td>0.24</td> <td>0.41</td> </tr> <tr class="ours"> <td>Llama3.2-1B-Finetuned</td> <td>0.18</td> <td>0.76</td> <td>0.24</td> <td>0.49</td> <td>0.12</td> <td>0.81</td> <td>0.22</td> <td>0.40</td> </tr> <tr class="ours"> <td>Llama3.2-3B-Finetuned</td> <td>0.26</td> <td>0.84</td> <td>0.32</td> <td>0.53</td> <td>0.18</td> <td>0.87</td> <td>0.26</td> <td>0.43</td> </tr> <tr> <td>GPT-3.5 Turbo (expert)</td> <td>0.27</td> <td><strong>0.90</strong></td> <td>0.37</td> <td>0.54</td> <td><strong>0.32</strong></td> <td><strong>0.94</strong></td> <td><strong>0.50</strong></td> <td><strong>0.54</strong></td> </tr> <tr> <td>Base (predefined phrases)</td> <td>0.18</td> <td>0.64</td> <td>0.19</td> <td>0.50</td> <td>0.18</td> <td>0.64</td> <td>0.19</td> <td>0.50</td> </tr> </tbody> <caption>Open-vocabulary segmentation on WayveScenes101. Shaded rows are our fine-tuned models; bold is the best in each column.</caption> </table> </div> <h2 id="conclusion">Conclusion</h2> <p>Integrating LLMs with Language Embedded 3D Gaussians improves open-vocabulary object segmentation in complex driving scenes, and fine-tuned small language models can match the larger expert model, which makes on-device deployment practical. Next, we want to connect this semantic understanding to driving planners and turn it into actionable information for decision-making.</p> <h2 id="citation">Citation</h2> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">chahe2025query3d</span><span class="p">,</span>
+  <span class="na">title</span>     <span class="p">=</span> <span class="s">{Query3D: LLM-Powered Open-Vocabulary Scene Segmentation with Language Embedded 3D Gaussians}</span><span class="p">,</span>
+  <span class="na">author</span>    <span class="p">=</span> <span class="s">{Chahe, Amirhosein and Zhou, Lifeng}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW)}</span><span class="p">,</span>
+  <span class="na">year</span>      <span class="p">=</span> <span class="s">{2025}</span>
+<span class="p">}</span></code></pre></figure> </article> <p class="pub-back"> <a href="/publications/"><i class="fa-solid fa-arrow-left"></i> All publications</a> </p> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Amirhosein Chahe. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with the <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "about",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-publications",
+          title: "publications",
+          description: "Publications in reverse chronological order.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "Download the PDF version with the icon on the right.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "news-received-the-seaman-award-from-the-college-of-engineering-at-drexel-university-for-outstanding-academic-and-research-achievements",
+          title: 'Received the Seaman Award from the College of Engineering at Drexel University for...',
+          description: "",
+          section: "News",},{id: "news-our-paper-dynamic-adversarial-attacks-on-autonomous-driving-systems-was-presented-at-rss-2024-in-delft-the-netherlands",
+          title: 'Our paper Dynamic Adversarial Attacks on Autonomous Driving Systems was presented at RSS...',
+          description: "",
+          section: "News",},{id: "news-trophy-query3d-received-the-best-paper-award-at-the-llvm-ad-workshop-at-wacv-2025",
+          title: '<img class="emoji" title=":trophy:" alt=":trophy:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f3c6.png" height="20" width="20"> Query3D received the Best Paper Award at the LLVM-AD Workshop at WACV...',
+          description: "",
+          section: "News",},{id: "news-reasondrive-on-reasoning-enhanced-small-vlms-for-driving-vqa-was-accepted-to-the-cvpr-2025-workshops-code-and-data-are-on-github",
+          title: 'ReasonDrive, on reasoning-enhanced small VLMs for driving VQA, was accepted to the CVPR...',
+          description: "",
+          section: "News",},{id: "news-started-a-summer-research-internship-at-honda-research-institute-usa-working-on-planning-aware-occlusion-reasoning-with-vision-language-models",
+          title: 'Started a summer research internship at Honda Research Institute USA, working on planning-aware...',
+          description: "",
+          section: "News",},{id: "news-pijepa-which-warm-starts-world-model-planning-with-a-vla-policy-prior-for-language-conditioned-navigation-was-accepted-to-the-cvpr-2026-workshops-code-is-on-github",
+          title: 'PiJEPA, which warm-starts world-model planning with a VLA policy prior for language-conditioned navigation,...',
+          description: "",
+          section: "News",},{id: "news-back-at-honda-research-institute-usa-for-a-second-summer-distilling-a-large-driving-model-into-a-compact-one-step-vision-language-policy-for-the-nvidia-alpasim-closed-loop-challenge",
+          title: 'Back at Honda Research Institute USA for a second summer, distilling a large...',
+          description: "",
+          section: "News",},{id: "news-tada-what-s-hidden-matters-on-identifying-planning-critical-occluded-agents-with-vlms-was-accepted-to-iros-2026",
+          title: '<img class="emoji" title=":tada:" alt=":tada:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f389.png" height="20" width="20"> What’s Hidden Matters, on identifying planning-critical occluded agents with VLMs, was accepted...',
+          description: "",
+          section: "News",},{id: "news-new-preprint-latent-world-models-with-monotone-planning-costs-for-image-goal-navigation-state-of-the-art-image-goal-navigation-on-gnm-plus-zero-shot-deployment-on-a-clearpath-husky",
+          title: 'New preprint: Latent World Models with Monotone Planning Costs for Image-Goal Navigation. State-of-the-art...',
+          description: "",
+          section: "News",},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%61%63%34%34%36%32@%64%72%65%78%65%6C.%65%64%75", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=MeK_1LUAAAAJ", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/AmirhoseinCh", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/amirhoseinchahe", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/Amirhosein_Chahe_CV.pdf", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>

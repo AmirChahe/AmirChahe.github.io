@@ -1,0 +1,389 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Policy-Guided World Model Planning for Language-Conditioned Visual Navigation | Amirhosein Chahe </title> <meta name="author" content="Amirhosein Chahe"> <meta name="description" content="Project page for PiJEPA (CVPR 2026 Workshops): warm-starting MPPI planning in a JEPA world model with the action distribution of a fine-tuned Octo policy for instruction-following visual navigation."> <meta name="keywords" content="Amirhosein Chahe, world models, model-based planning, vision-language models, autonomous driving, robot navigation, robotics, Drexel University"> <meta property="og:site_name" content="Amirhosein Chahe"> <meta property="og:type" content="website"> <meta property="og:title" content="Amirhosein Chahe | Policy-Guided World Model Planning for Language-Conditioned Visual Navigation"> <meta property="og:url" content="https://amirchahe.github.io/publications/pijepa/"> <meta property="og:description" content="Project page for PiJEPA (CVPR 2026 Workshops): warm-starting MPPI planning in a JEPA world model with the action distribution of a fine-tuned Octo policy for instruction-following visual navigation."> <meta property="og:image" content="https://amirchahe.github.io/assets/img/prof_pic.jpg"> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Policy-Guided World Model Planning for Language-Conditioned Visual Navigation"> <meta name="twitter:description" content="Project page for PiJEPA (CVPR 2026 Workshops): warm-starting MPPI planning in a JEPA world model with the action distribution of a fine-tuned Octo policy for instruction-following visual navigation."> <meta name="twitter:image" content="https://amirchahe.github.io/assets/img/prof_pic.jpg"> <script type="application/ld+json">
+    {
+        "author":
+        {
+            "@type": "Person",
+            "name": "Amirhosein Chahe"
+        },
+        "url": "https://amirchahe.github.io/publications/pijepa/",
+        "@type": "WebSite",
+        "description": "Project page for PiJEPA (CVPR 2026 Workshops): warm-starting MPPI planning in a JEPA world model with the action distribution of a fine-tuned Octo policy for instruction-following visual navigation.",
+        "headline": "Policy-Guided World Model Planning for Language-Conditioned Visual Navigation",
+        
+        "sameAs": ["https://scholar.google.com/citations?user=MeK_1LUAAAAJ","https://github.com/AmirhoseinCh","https://www.linkedin.com/in/amirhoseinchahe",null],
+        
+        "name": "Amirhosein Chahe",
+        "@context": "https://schema.org"
+    }
+  </script> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%A4%96&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://amirchahe.github.io/publications/pijepa/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Amirhosein</span> Chahe </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item active"> <a class="nav-link" href="/publications/">publications <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <style>
+  .pub-page .pub-header {
+    text-align: center;
+    margin-bottom: 2.25rem;
+  }
+  .pub-page .pub-badge {
+    display: inline-block;
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 0.25rem 0.7rem;
+    border-radius: 0.3rem;
+    margin-bottom: 0.9rem;
+  }
+  .pub-page .pub-title {
+    font-size: 2rem;
+    line-height: 1.25;
+    font-weight: 600;
+    margin: 0 auto 0.9rem;
+    max-width: 52rem;
+  }
+  .pub-page .pub-authors {
+    font-size: 1.05rem;
+    margin-bottom: 0.25rem;
+  }
+  .pub-page .pub-authors .me {
+    border-bottom: 1px solid currentColor;
+  }
+  .pub-page .pub-affiliations,
+  .pub-page .pub-venue {
+    color: var(--global-text-color-light);
+    font-size: 0.92rem;
+    margin-bottom: 0.2rem;
+  }
+  .pub-page .pub-venue {
+    font-style: italic;
+  }
+  .pub-page .pub-award {
+    display: inline-block;
+    margin-top: 0.6rem;
+    padding: 0.3rem 0.8rem;
+    border: 1px solid var(--global-highlight-color, #b5651d);
+    border-radius: 2rem;
+    font-weight: 600;
+    font-size: 0.92rem;
+  }
+  .pub-page .pub-links {
+    margin-top: 1.1rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  .pub-page .pub-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--global-text-color);
+    border: 1px solid var(--global-text-color);
+    border-radius: 2rem;
+    padding: 0.3rem 0.95rem;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+  .pub-page .pub-links a:hover {
+    color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+  }
+  .pub-page .pub-tldr {
+    background: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.5rem;
+    padding: 1rem 1.25rem;
+    margin: 0 0 2rem;
+    font-size: 1.02rem;
+  }
+  .pub-page .pub-tldr strong:first-child {
+    color: var(--global-theme-color);
+  }
+  .pub-page article h2 {
+    font-size: 1.45rem;
+    font-weight: 600;
+    margin-top: 2.5rem;
+    margin-bottom: 0.9rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+  .pub-page article h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+  }
+  .pub-page figure {
+    margin: 1.25rem 0;
+  }
+  .pub-page figure img,
+  .pub-page figure video {
+    max-width: 100%;
+    height: auto;
+  }
+  .pub-page img.pub-figure-white {
+    background: #fff;
+  }
+  .pub-page .caption,
+  .pub-page figcaption {
+    color: var(--global-text-color-light);
+    font-size: 0.875rem;
+    text-align: center;
+    margin-top: 0.5rem;
+  }
+  .pub-page .pub-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+  .pub-page .pub-row > * {
+    flex: 1 1 260px;
+    min-width: 0;
+  }
+  .pub-page .pub-row > .pub-narrow {
+    flex: 0 1 300px;
+  }
+  .pub-page .pub-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 1.5rem 0;
+  }
+  .pub-page .pub-stat {
+    flex: 1 1 150px;
+    text-align: center;
+    padding: 1rem 0.5rem;
+    background: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.5rem;
+  }
+  .pub-page .pub-stat .num {
+    display: block;
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--global-theme-color);
+  }
+  .pub-page .pub-stat .label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+    margin-top: 0.35rem;
+  }
+  .pub-page .pub-table-wrap {
+    overflow-x: auto;
+    margin: 1.25rem 0;
+  }
+  .pub-page table.pub-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 0.88rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .pub-page table.pub-table th,
+  .pub-page table.pub-table td {
+    padding: 0.35rem 0.6rem;
+    border-bottom: 1px solid var(--global-divider-color);
+    text-align: center;
+    white-space: nowrap;
+  }
+  .pub-page table.pub-table th:first-child,
+  .pub-page table.pub-table td:first-child {
+    text-align: left;
+  }
+  .pub-page table.pub-table thead th {
+    border-bottom: 2px solid var(--global-text-color-light);
+    font-weight: 600;
+  }
+  .pub-page table.pub-table thead tr + tr th:first-child {
+    text-align: center;
+  }
+  .pub-page table.pub-table tr.group td {
+    font-weight: 600;
+    font-style: italic;
+    color: var(--global-text-color-light);
+    padding-top: 0.7rem;
+  }
+  .pub-page table.pub-table tr.ours td {
+    background: var(--global-card-bg-color);
+    font-weight: 600;
+  }
+  .pub-page table.pub-table caption {
+    caption-side: bottom;
+    color: var(--global-text-color-light);
+    font-size: 0.85rem;
+    text-align: center;
+    padding-top: 0.5rem;
+  }
+  .pub-page .pub-video-embed {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    margin: 1.25rem 0 0.5rem;
+  }
+  .pub-page .pub-video-embed iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 0.5rem;
+  }
+  .pub-page .pub-poster-actions {
+    text-align: center;
+    margin-top: 0.75rem;
+  }
+  .pub-page .pub-poster-actions a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--global-text-color);
+    border: 1px solid var(--global-text-color);
+    border-radius: 2rem;
+    padding: 0.3rem 0.95rem;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+  .pub-page .pub-poster-actions a:hover {
+    color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+  }
+  .pub-page .pub-back {
+    margin-top: 2.5rem;
+    font-size: 0.95rem;
+  }
+  @media (max-width: 576px) {
+    .pub-page .pub-title {
+      font-size: 1.55rem;
+    }
+  }
+</style> <div class="post pub-page"> <header class="pub-header"> <span class="pub-badge" style="background-color: #1f6f5c">CVPRW 2026</span> <h1 class="pub-title">Policy-Guided World Model Planning for Language-Conditioned Visual Navigation</h1> <p class="pub-authors"><span class="me">Amirhosein Chahe</span>, <a href="https://zhourobotics.github.io/" rel="external nofollow noopener" target="_blank">Lifeng Zhou</a></p> <p class="pub-affiliations">Drexel University, Philadelphia, PA</p> <p class="pub-venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), WDFM-EAI Workshop, 2026</p> <div class="pub-links"> <a href="https://arxiv.org/pdf/2603.25981" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Paper</a> <a href="https://openaccess.thecvf.com/content/CVPR2026W/WDFM-EAI/html/Chahe_Policy-Guided_World_Model_Planning_for_Language-Conditioned_Visual_Navigation_CVPRW_2026_paper.html" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-book-open"></i> CVF Open Access</a> <a href="https://arxiv.org/abs/2603.25981" target="_blank" rel="noopener noreferrer"><i class="ai ai-arxiv"></i> arXiv</a> <a href="https://github.com/AmirhoseinCh/PiJEPA" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a> <a href="/assets/pdf/posters/pijepa_cvprw2026_poster.pdf"><i class="fa-solid fa-image"></i> Poster</a> </div> </header> <div class="pub-tldr"> <strong>TL;DR</strong> Reactive navigation policies follow instructions but cannot look ahead; latent world models can plan but start from an uninformed guess. PiJEPA uses a fine-tuned Octo policy as the planner's prior: its action distribution warm-starts MPPI over a JEPA world model, which gives the best positional accuracy on CAST for only 14% extra latency.</div> <article> <h2 id="the-problem">The problem</h2> <p>Given the current camera view \(o_t\), a goal image \(o_g\) and a language instruction \(\ell\) such as “move forward curving slightly to the left”, the robot must produce actions that reach the goal while respecting the instruction. Two families of methods exist, and both fall short:</p> <ul> <li> <strong>Reactive policies</strong> (Octo, NoMaD, CAST) are fast and follow instructions, but they are greedy: one forward pass, no look-ahead.</li> <li> <strong>Latent world models</strong> (JEPA world models) can plan, but MPPI starts from an uninformed Gaussian, so it converges slowly and gets stuck in local minima in a high-dimensional action space.</li> </ul> <p><strong>Our idea:</strong> use the policy as the planner’s <strong>prior</strong>, not as its replacement.</p> <h2 id="pijepa">PiJEPA</h2> <p>PiJEPA is a two-stage framework that combines a learned navigation policy with latent world model planning:</p> <ol> <li> <strong>Policy prior.</strong> We fine-tune an Octo generalist policy, with a frozen pretrained vision encoder (DINOv2 or V-JEPA-2), on the CAST navigation dataset. Its diffusion head turns the current observation and instruction into action-chunk samples, whose mean and standard deviation \((\mu_\pi, \sigma_\pi)\) form an informed action distribution.</li> <li> <strong>Policy-guided MPPI.</strong> We warm-start Model Predictive Path Integral (MPPI) planning from that distribution instead of an uninformed Gaussian. Each candidate action sequence is rolled out in a separately trained <strong>JEPA world model</strong> that predicts future latent states in the embedding space of the same frozen encoder, and is scored by the distance between the predicted final embedding and the goal embedding.</li> </ol> <p>The language instruction enters only through the policy; the world model is language-agnostic and models visual-action dynamics, and the goal image enters through the planning cost. The policy supplies instruction-aware structure, and MPPI supplies goal-aware correction in latent space.</p> <div> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/publications/pijepa/overview-480.webp 480w,/assets/img/publications/pijepa/overview-800.webp 800w,/assets/img/publications/pijepa/overview-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/publications/pijepa/overview.png" class="img-fluid rounded z-depth-1 pub-figure-white" width="100%" height="auto" alt="PiJEPA overview: the Octo policy produces a policy prior that initializes MPPI resampling over a JEPA world model unrolled in latent space toward the goal embedding" data-zoomable="" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> <figcaption class="caption">Overview of PiJEPA. The fine-tuned Octo policy produces a policy prior from the start image and instruction; PiJEPA refines it with temperature-weighted resampling, scoring each candidate by unrolling the JEPA predictor and comparing the final latent to the goal embedding.</figcaption> </figure> </div> <p>We also study systematically how the choice of vision encoder, <strong>DINOv2 ViT-S</strong> (image features) or <strong>V-JEPA-2 ViT-L</strong> (video features), affects both the policy and the world model.</p> <h2 id="results">Results</h2> <p>We compare four planners on the CAST validation set: the reactive <strong>Octo</strong> policy; <strong>MPPI</strong> over the world model with an uninformed prior; <strong>Octo-WM</strong>, which scores Octo’s samples with the world model and picks the best without optimizing; and <strong>PiJEPA</strong>. PiJEPA has the best positional accuracy with both encoders.</p> <div class="pub-table-wrap"> <table class="pub-table"> <thead> <tr> <th rowspan="2">Method</th> <th colspan="4">DINOv2 ViT-S</th> <th colspan="4">V-JEPA-2 ViT-L</th> </tr> <tr> <th>ATE XY RMSE (m)</th> <th>ATE XY mean (m)</th> <th>ATE XY final (m)</th> <th>ATE heading RMSE (°)</th> <th>ATE XY RMSE (m)</th> <th>ATE XY mean (m)</th> <th>ATE XY final (m)</th> <th>ATE heading RMSE (°)</th> </tr> </thead> <tbody> <tr> <td>Octo</td> <td>1.98</td> <td>1.65</td> <td>3.19</td> <td>20.08</td> <td>1.72</td> <td>1.36</td> <td>3.02</td> <td><strong>18.72</strong></td> </tr> <tr> <td>MPPI</td> <td>1.85</td> <td>1.48</td> <td>3.23</td> <td><strong>18.79</strong></td> <td>1.87</td> <td>1.50</td> <td>3.29</td> <td>19.15</td> </tr> <tr> <td>Octo-WM</td> <td>1.80</td> <td>1.43</td> <td>3.15</td> <td>22.16</td> <td>1.67</td> <td>1.35</td> <td><strong>2.87</strong></td> <td>20.63</td> </tr> <tr class="ours"> <td>PiJEPA (ours)</td> <td><strong>1.78</strong></td> <td><strong>1.42</strong></td> <td><strong>3.12</strong></td> <td>19.89</td> <td><strong>1.65</strong></td> <td><strong>1.32</strong></td> <td>2.88</td> <td>19.13</td> </tr> </tbody> <caption>Absolute trajectory error on CAST validation episodes; lower is better, best in bold. The paper also reports relative pose error.</caption> </table> </div> <ul> <li> <strong>Warm starts beat uninformed search.</strong> Uninformed MPPI does well on heading but is the weakest on position with V-JEPA-2; starting from the policy fixes this. With the richer V-JEPA-2 encoder, the ATE XY final gap between PiJEPA and uninformed MPPI grows from 0.11 m (DINOv2) to 0.41 m.</li> <li> <strong>World model scoring already helps.</strong> Octo-WM improves a lot over raw Octo (with V-JEPA-2, ATE XY final drops from 3.02 m to 2.87 m), and refinement with MPPI adds trajectory-level accuracy on top.</li> <li> <strong>V-JEPA-2 is the stronger encoder overall:</strong> even its Octo baseline (1.72 m ATE XY RMSE) beats the best DINOv2 method (1.78 m).</li> <li> <strong>Planning is practically free.</strong> For an 8-step plan on one H200 GPU, Octo’s diffusion sampling takes about 2.13 s and the MPPI planner only 0.35 s, so planning adds 14% to the total of 2.48 s.</li> </ul> <div> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/publications/pijepa/qualitative-480.webp 480w,/assets/img/publications/pijepa/qualitative-800.webp 800w,/assets/img/publications/pijepa/qualitative-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/publications/pijepa/qualitative.png" class="img-fluid rounded z-depth-1 pub-figure-white" width="100%" height="auto" alt="Start and goal images with trajectory plots for GT, MPPI, Octo, Octo-WM and PiJEPA under DINOv2 and V-JEPA-2" data-zoomable="" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> <figcaption class="caption">Instruction: "Move forward with minor course correction". PiJEPA (green) tracks the ground truth (black) most closely with both encoders, while uninformed MPPI (red) deviates and Octo (blue) drifts over longer horizons.</figcaption> </figure> </div> <h3 id="failure-mode">Failure mode</h3> <p>Ambiguous instructions remain hard. With “follow the building”, several buildings are visible: Octo veers toward the wrong one, and the world model’s predicted latents barely change across the horizon, so MPPI cannot tell the candidates apart. PiJEPA partly recovers through the policy anchor but still falls short of the ground truth.</p> <div> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/publications/pijepa/failure_case-480.webp 480w,/assets/img/publications/pijepa/failure_case-800.webp 800w,/assets/img/publications/pijepa/failure_case-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/publications/pijepa/failure_case.png" class="img-fluid rounded z-depth-1 pub-figure-white" width="100%" height="auto" alt="Ground-truth frames and world model predictions for the instruction follow the building, with trajectory comparison" data-zoomable="" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> <figcaption class="caption">Failure case: ground-truth frames (top), world model predictions (bottom) and the resulting trajectories.</figcaption> </figure> </div> <p>Promising directions are diversity-promoting rollouts, waypoint costs and closed-loop replanning.</p> <h2 id="poster">Poster</h2> <p>Presented at the WDFM-EAI Workshop, CVPR 2026 (Denver).</p> <div> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/publications/pijepa/poster-480.webp 480w,/assets/img/publications/pijepa/poster-800.webp 800w,/assets/img/publications/pijepa/poster-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/publications/pijepa/poster.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" alt="CVPR 2026 workshop poster for PiJEPA" data-zoomable="" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> </figure> </div> <div class="pub-poster-actions"> <a href="/assets/pdf/posters/pijepa_cvprw2026_poster.pdf"><i class="fa-solid fa-file-pdf"></i> Download poster (PDF)</a> </div> <h2 id="citation">Citation</h2> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">chahe2026policy</span><span class="p">,</span>
+  <span class="na">title</span>     <span class="p">=</span> <span class="s">{Policy-Guided World Model Planning for Language-Conditioned Visual Navigation}</span><span class="p">,</span>
+  <span class="na">author</span>    <span class="p">=</span> <span class="s">{Chahe, Amirhosein and Zhou, Lifeng}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)}</span><span class="p">,</span>
+  <span class="na">year</span>      <span class="p">=</span> <span class="s">{2026}</span>
+<span class="p">}</span></code></pre></figure> </article> <p class="pub-back"> <a href="/publications/"><i class="fa-solid fa-arrow-left"></i> All publications</a> </p> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Amirhosein Chahe. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with the <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "about",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-publications",
+          title: "publications",
+          description: "Publications in reverse chronological order.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "Download the PDF version with the icon on the right.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "news-received-the-seaman-award-from-the-college-of-engineering-at-drexel-university-for-outstanding-academic-and-research-achievements",
+          title: 'Received the Seaman Award from the College of Engineering at Drexel University for...',
+          description: "",
+          section: "News",},{id: "news-our-paper-dynamic-adversarial-attacks-on-autonomous-driving-systems-was-presented-at-rss-2024-in-delft-the-netherlands",
+          title: 'Our paper Dynamic Adversarial Attacks on Autonomous Driving Systems was presented at RSS...',
+          description: "",
+          section: "News",},{id: "news-trophy-query3d-received-the-best-paper-award-at-the-llvm-ad-workshop-at-wacv-2025",
+          title: '<img class="emoji" title=":trophy:" alt=":trophy:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f3c6.png" height="20" width="20"> Query3D received the Best Paper Award at the LLVM-AD Workshop at WACV...',
+          description: "",
+          section: "News",},{id: "news-reasondrive-on-reasoning-enhanced-small-vlms-for-driving-vqa-was-accepted-to-the-cvpr-2025-workshops-code-and-data-are-on-github",
+          title: 'ReasonDrive, on reasoning-enhanced small VLMs for driving VQA, was accepted to the CVPR...',
+          description: "",
+          section: "News",},{id: "news-started-a-summer-research-internship-at-honda-research-institute-usa-working-on-planning-aware-occlusion-reasoning-with-vision-language-models",
+          title: 'Started a summer research internship at Honda Research Institute USA, working on planning-aware...',
+          description: "",
+          section: "News",},{id: "news-pijepa-which-warm-starts-world-model-planning-with-a-vla-policy-prior-for-language-conditioned-navigation-was-accepted-to-the-cvpr-2026-workshops-code-is-on-github",
+          title: 'PiJEPA, which warm-starts world-model planning with a VLA policy prior for language-conditioned navigation,...',
+          description: "",
+          section: "News",},{id: "news-back-at-honda-research-institute-usa-for-a-second-summer-distilling-a-large-driving-model-into-a-compact-one-step-vision-language-policy-for-the-nvidia-alpasim-closed-loop-challenge",
+          title: 'Back at Honda Research Institute USA for a second summer, distilling a large...',
+          description: "",
+          section: "News",},{id: "news-tada-what-s-hidden-matters-on-identifying-planning-critical-occluded-agents-with-vlms-was-accepted-to-iros-2026",
+          title: '<img class="emoji" title=":tada:" alt=":tada:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f389.png" height="20" width="20"> What’s Hidden Matters, on identifying planning-critical occluded agents with VLMs, was accepted...',
+          description: "",
+          section: "News",},{id: "news-new-preprint-latent-world-models-with-monotone-planning-costs-for-image-goal-navigation-state-of-the-art-image-goal-navigation-on-gnm-plus-zero-shot-deployment-on-a-clearpath-husky",
+          title: 'New preprint: Latent World Models with Monotone Planning Costs for Image-Goal Navigation. State-of-the-art...',
+          description: "",
+          section: "News",},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%61%63%34%34%36%32@%64%72%65%78%65%6C.%65%64%75", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=MeK_1LUAAAAJ", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/AmirhoseinCh", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/amirhoseinchahe", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/Amirhosein_Chahe_CV.pdf", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>

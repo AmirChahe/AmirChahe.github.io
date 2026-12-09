@@ -1,0 +1,389 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Combining Deep Learning and Game Theory for Path Planning in Autonomous Racing Cars | Amirhosein Chahe </title> <meta name="author" content="Amirhosein Chahe"> <meta name="description" content="Project page for Combining Deep Learning and Game Theory for Path Planning in Autonomous Racing Cars (ICRoM 2022): LSTM opponent prediction and game-theoretic decisions for overtaking and blocking in CARLA."> <meta name="keywords" content="Amirhosein Chahe, world models, model-based planning, vision-language models, autonomous driving, robot navigation, robotics, Drexel University"> <meta property="og:site_name" content="Amirhosein Chahe"> <meta property="og:type" content="website"> <meta property="og:title" content="Amirhosein Chahe | Combining Deep Learning and Game Theory for Path Planning in Autonomous Racing Cars"> <meta property="og:url" content="https://amirchahe.github.io/publications/game-theoretic-racing/"> <meta property="og:description" content="Project page for Combining Deep Learning and Game Theory for Path Planning in Autonomous Racing Cars (ICRoM 2022): LSTM opponent prediction and game-theoretic decisions for overtaking and blocking in CARLA."> <meta property="og:image" content="https://amirchahe.github.io/assets/img/prof_pic.jpg"> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Combining Deep Learning and Game Theory for Path Planning in Autonomous Racing Cars"> <meta name="twitter:description" content="Project page for Combining Deep Learning and Game Theory for Path Planning in Autonomous Racing Cars (ICRoM 2022): LSTM opponent prediction and game-theoretic decisions for overtaking and blocking in CARLA."> <meta name="twitter:image" content="https://amirchahe.github.io/assets/img/prof_pic.jpg"> <script type="application/ld+json">
+    {
+        "author":
+        {
+            "@type": "Person",
+            "name": "Amirhosein Chahe"
+        },
+        "url": "https://amirchahe.github.io/publications/game-theoretic-racing/",
+        "@type": "WebSite",
+        "description": "Project page for Combining Deep Learning and Game Theory for Path Planning in Autonomous Racing Cars (ICRoM 2022): LSTM opponent prediction and game-theoretic decisions for overtaking and blocking in CARLA.",
+        "headline": "Combining Deep Learning and Game Theory for Path Planning in Autonomous Racing Cars",
+        
+        "sameAs": ["https://scholar.google.com/citations?user=MeK_1LUAAAAJ","https://github.com/AmirhoseinCh","https://www.linkedin.com/in/amirhoseinchahe",null],
+        
+        "name": "Amirhosein Chahe",
+        "@context": "https://schema.org"
+    }
+  </script> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%A4%96&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://amirchahe.github.io/publications/game-theoretic-racing/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Amirhosein</span> Chahe </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item active"> <a class="nav-link" href="/publications/">publications <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <style>
+  .pub-page .pub-header {
+    text-align: center;
+    margin-bottom: 2.25rem;
+  }
+  .pub-page .pub-badge {
+    display: inline-block;
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 0.25rem 0.7rem;
+    border-radius: 0.3rem;
+    margin-bottom: 0.9rem;
+  }
+  .pub-page .pub-title {
+    font-size: 2rem;
+    line-height: 1.25;
+    font-weight: 600;
+    margin: 0 auto 0.9rem;
+    max-width: 52rem;
+  }
+  .pub-page .pub-authors {
+    font-size: 1.05rem;
+    margin-bottom: 0.25rem;
+  }
+  .pub-page .pub-authors .me {
+    border-bottom: 1px solid currentColor;
+  }
+  .pub-page .pub-affiliations,
+  .pub-page .pub-venue {
+    color: var(--global-text-color-light);
+    font-size: 0.92rem;
+    margin-bottom: 0.2rem;
+  }
+  .pub-page .pub-venue {
+    font-style: italic;
+  }
+  .pub-page .pub-award {
+    display: inline-block;
+    margin-top: 0.6rem;
+    padding: 0.3rem 0.8rem;
+    border: 1px solid var(--global-highlight-color, #b5651d);
+    border-radius: 2rem;
+    font-weight: 600;
+    font-size: 0.92rem;
+  }
+  .pub-page .pub-links {
+    margin-top: 1.1rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  .pub-page .pub-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--global-text-color);
+    border: 1px solid var(--global-text-color);
+    border-radius: 2rem;
+    padding: 0.3rem 0.95rem;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+  .pub-page .pub-links a:hover {
+    color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+  }
+  .pub-page .pub-tldr {
+    background: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.5rem;
+    padding: 1rem 1.25rem;
+    margin: 0 0 2rem;
+    font-size: 1.02rem;
+  }
+  .pub-page .pub-tldr strong:first-child {
+    color: var(--global-theme-color);
+  }
+  .pub-page article h2 {
+    font-size: 1.45rem;
+    font-weight: 600;
+    margin-top: 2.5rem;
+    margin-bottom: 0.9rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+  .pub-page article h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+  }
+  .pub-page figure {
+    margin: 1.25rem 0;
+  }
+  .pub-page figure img,
+  .pub-page figure video {
+    max-width: 100%;
+    height: auto;
+  }
+  .pub-page img.pub-figure-white {
+    background: #fff;
+  }
+  .pub-page .caption,
+  .pub-page figcaption {
+    color: var(--global-text-color-light);
+    font-size: 0.875rem;
+    text-align: center;
+    margin-top: 0.5rem;
+  }
+  .pub-page .pub-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+  .pub-page .pub-row > * {
+    flex: 1 1 260px;
+    min-width: 0;
+  }
+  .pub-page .pub-row > .pub-narrow {
+    flex: 0 1 300px;
+  }
+  .pub-page .pub-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 1.5rem 0;
+  }
+  .pub-page .pub-stat {
+    flex: 1 1 150px;
+    text-align: center;
+    padding: 1rem 0.5rem;
+    background: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.5rem;
+  }
+  .pub-page .pub-stat .num {
+    display: block;
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--global-theme-color);
+  }
+  .pub-page .pub-stat .label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+    margin-top: 0.35rem;
+  }
+  .pub-page .pub-table-wrap {
+    overflow-x: auto;
+    margin: 1.25rem 0;
+  }
+  .pub-page table.pub-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 0.88rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .pub-page table.pub-table th,
+  .pub-page table.pub-table td {
+    padding: 0.35rem 0.6rem;
+    border-bottom: 1px solid var(--global-divider-color);
+    text-align: center;
+    white-space: nowrap;
+  }
+  .pub-page table.pub-table th:first-child,
+  .pub-page table.pub-table td:first-child {
+    text-align: left;
+  }
+  .pub-page table.pub-table thead th {
+    border-bottom: 2px solid var(--global-text-color-light);
+    font-weight: 600;
+  }
+  .pub-page table.pub-table thead tr + tr th:first-child {
+    text-align: center;
+  }
+  .pub-page table.pub-table tr.group td {
+    font-weight: 600;
+    font-style: italic;
+    color: var(--global-text-color-light);
+    padding-top: 0.7rem;
+  }
+  .pub-page table.pub-table tr.ours td {
+    background: var(--global-card-bg-color);
+    font-weight: 600;
+  }
+  .pub-page table.pub-table caption {
+    caption-side: bottom;
+    color: var(--global-text-color-light);
+    font-size: 0.85rem;
+    text-align: center;
+    padding-top: 0.5rem;
+  }
+  .pub-page .pub-video-embed {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    margin: 1.25rem 0 0.5rem;
+  }
+  .pub-page .pub-video-embed iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 0.5rem;
+  }
+  .pub-page .pub-poster-actions {
+    text-align: center;
+    margin-top: 0.75rem;
+  }
+  .pub-page .pub-poster-actions a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--global-text-color);
+    border: 1px solid var(--global-text-color);
+    border-radius: 2rem;
+    padding: 0.3rem 0.95rem;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+  .pub-page .pub-poster-actions a:hover {
+    color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+  }
+  .pub-page .pub-back {
+    margin-top: 2.5rem;
+    font-size: 0.95rem;
+  }
+  @media (max-width: 576px) {
+    .pub-page .pub-title {
+      font-size: 1.55rem;
+    }
+  }
+</style> <div class="post pub-page"> <header class="pub-header"> <span class="pub-badge" style="background-color: #8a6a2b">ICRoM 2022</span> <h1 class="pub-title">Combining Deep Learning and Game Theory for Path Planning in Autonomous Racing Cars</h1> <p class="pub-authors">A. Ardekani, <span class="me">A. Chahe</span>, M. Hairi Yazdi</p> <p class="pub-venue">RSI International Conference on Robotics and Mechatronics (ICRoM), 2022</p> <div class="pub-links"> <a href="https://ieeexplore.ieee.org/document/10025073" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-book-open"></i> IEEE Xplore</a> </div> </header> <div class="pub-tldr"> <strong>TL;DR</strong> A racing car has to plan around an opponent that reacts to it. We predict the opponent's behavior with LSTMs and choose our own maneuver with game theory, so the car can decide when to overtake and when to block.</div> <article> <h2 id="overview">Overview</h2> <p>Racing is a competitive multi-agent problem: the best path depends on what the opponent will do, and the opponent’s choice depends on ours. This work brings learning and strategic reasoning together for path planning in autonomous racing.</p> <ul> <li> <strong>Opponent behavior prediction</strong> with LSTM networks.</li> <li> <strong>Game-theoretic decision making</strong> with payoff matrices over the two cars’ options.</li> <li><strong>Simulation in CARLA.</strong></li> </ul> <p>The same ideas apply to competitive multi-agent scenarios and strategic path planning in general.</p> <h2 id="overtaking-and-blocking">Overtaking and blocking</h2> <div class="pub-row"> <figure> <video src="/assets/video/publications/racing_overtaking.mp4" autoplay="" muted="" loop="" playsinline="" class="rounded z-depth-1" style="width: 100%;"></video> <figcaption>Overtaking.</figcaption> </figure> <figure> <video src="/assets/video/publications/racing_blocking.mp4" autoplay="" muted="" loop="" playsinline="" class="rounded z-depth-1" style="width: 100%;"></video> <figcaption>Blocking.</figcaption> </figure> </div> <h2 id="citation">Citation</h2> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">ardekani2022combining</span><span class="p">,</span>
+  <span class="na">title</span>     <span class="p">=</span> <span class="s">{Combining Deep Learning and Game Theory for Path Planning in Autonomous Racing Cars}</span><span class="p">,</span>
+  <span class="na">author</span>    <span class="p">=</span> <span class="s">{Ardekani, A. and Chahe, A. and Hairi Yazdi, M.}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{RSI International Conference on Robotics and Mechatronics (ICRoM)}</span><span class="p">,</span>
+  <span class="na">year</span>      <span class="p">=</span> <span class="s">{2022}</span>
+<span class="p">}</span></code></pre></figure> </article> <p class="pub-back"> <a href="/publications/"><i class="fa-solid fa-arrow-left"></i> All publications</a> </p> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Amirhosein Chahe. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with the <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "about",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-publications",
+          title: "publications",
+          description: "Publications in reverse chronological order.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "Download the PDF version with the icon on the right.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "news-received-the-seaman-award-from-the-college-of-engineering-at-drexel-university-for-outstanding-academic-and-research-achievements",
+          title: 'Received the Seaman Award from the College of Engineering at Drexel University for...',
+          description: "",
+          section: "News",},{id: "news-our-paper-dynamic-adversarial-attacks-on-autonomous-driving-systems-was-presented-at-rss-2024-in-delft-the-netherlands",
+          title: 'Our paper Dynamic Adversarial Attacks on Autonomous Driving Systems was presented at RSS...',
+          description: "",
+          section: "News",},{id: "news-trophy-query3d-received-the-best-paper-award-at-the-llvm-ad-workshop-at-wacv-2025",
+          title: '<img class="emoji" title=":trophy:" alt=":trophy:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f3c6.png" height="20" width="20"> Query3D received the Best Paper Award at the LLVM-AD Workshop at WACV...',
+          description: "",
+          section: "News",},{id: "news-reasondrive-on-reasoning-enhanced-small-vlms-for-driving-vqa-was-accepted-to-the-cvpr-2025-workshops-code-and-data-are-on-github",
+          title: 'ReasonDrive, on reasoning-enhanced small VLMs for driving VQA, was accepted to the CVPR...',
+          description: "",
+          section: "News",},{id: "news-started-a-summer-research-internship-at-honda-research-institute-usa-working-on-planning-aware-occlusion-reasoning-with-vision-language-models",
+          title: 'Started a summer research internship at Honda Research Institute USA, working on planning-aware...',
+          description: "",
+          section: "News",},{id: "news-pijepa-which-warm-starts-world-model-planning-with-a-vla-policy-prior-for-language-conditioned-navigation-was-accepted-to-the-cvpr-2026-workshops-code-is-on-github",
+          title: 'PiJEPA, which warm-starts world-model planning with a VLA policy prior for language-conditioned navigation,...',
+          description: "",
+          section: "News",},{id: "news-back-at-honda-research-institute-usa-for-a-second-summer-distilling-a-large-driving-model-into-a-compact-one-step-vision-language-policy-for-the-nvidia-alpasim-closed-loop-challenge",
+          title: 'Back at Honda Research Institute USA for a second summer, distilling a large...',
+          description: "",
+          section: "News",},{id: "news-tada-what-s-hidden-matters-on-identifying-planning-critical-occluded-agents-with-vlms-was-accepted-to-iros-2026",
+          title: '<img class="emoji" title=":tada:" alt=":tada:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f389.png" height="20" width="20"> What’s Hidden Matters, on identifying planning-critical occluded agents with VLMs, was accepted...',
+          description: "",
+          section: "News",},{id: "news-new-preprint-latent-world-models-with-monotone-planning-costs-for-image-goal-navigation-state-of-the-art-image-goal-navigation-on-gnm-plus-zero-shot-deployment-on-a-clearpath-husky",
+          title: 'New preprint: Latent World Models with Monotone Planning Costs for Image-Goal Navigation. State-of-the-art...',
+          description: "",
+          section: "News",},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%61%63%34%34%36%32@%64%72%65%78%65%6C.%65%64%75", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=MeK_1LUAAAAJ", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/AmirhoseinCh", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/amirhoseinchahe", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/Amirhosein_Chahe_CV.pdf", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>

@@ -1,0 +1,389 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Latent World Models with Monotone Planning Costs for Image-Goal Navigation | Amirhosein Chahe </title> <meta name="author" content="Amirhosein Chahe"> <meta name="description" content="Project page for Latent World Models with Monotone Planning Costs (arXiv 2026): a DINO-based latent world model trained with an autoregressive rollout loss and a Monotone Cost Ranking loss for CEM planning in image-goal navigation."> <meta name="keywords" content="Amirhosein Chahe, world models, model-based planning, vision-language models, autonomous driving, robot navigation, robotics, Drexel University"> <meta property="og:site_name" content="Amirhosein Chahe"> <meta property="og:type" content="website"> <meta property="og:title" content="Amirhosein Chahe | Latent World Models with Monotone Planning Costs for Image-Goal Navigation"> <meta property="og:url" content="https://amirchahe.github.io/publications/latent-world-models/"> <meta property="og:description" content="Project page for Latent World Models with Monotone Planning Costs (arXiv 2026): a DINO-based latent world model trained with an autoregressive rollout loss and a Monotone Cost Ranking loss for CEM planning in image-goal navigation."> <meta property="og:image" content="https://amirchahe.github.io/assets/img/prof_pic.jpg"> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Latent World Models with Monotone Planning Costs for Image-Goal Navigation"> <meta name="twitter:description" content="Project page for Latent World Models with Monotone Planning Costs (arXiv 2026): a DINO-based latent world model trained with an autoregressive rollout loss and a Monotone Cost Ranking loss for CEM planning in image-goal navigation."> <meta name="twitter:image" content="https://amirchahe.github.io/assets/img/prof_pic.jpg"> <script type="application/ld+json">
+    {
+        "author":
+        {
+            "@type": "Person",
+            "name": "Amirhosein Chahe"
+        },
+        "url": "https://amirchahe.github.io/publications/latent-world-models/",
+        "@type": "WebSite",
+        "description": "Project page for Latent World Models with Monotone Planning Costs (arXiv 2026): a DINO-based latent world model trained with an autoregressive rollout loss and a Monotone Cost Ranking loss for CEM planning in image-goal navigation.",
+        "headline": "Latent World Models with Monotone Planning Costs for Image-Goal Navigation",
+        
+        "sameAs": ["https://scholar.google.com/citations?user=MeK_1LUAAAAJ","https://github.com/AmirhoseinCh","https://www.linkedin.com/in/amirhoseinchahe",null],
+        
+        "name": "Amirhosein Chahe",
+        "@context": "https://schema.org"
+    }
+  </script> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%A4%96&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://amirchahe.github.io/publications/latent-world-models/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Amirhosein</span> Chahe </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item active"> <a class="nav-link" href="/publications/">publications <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <style>
+  .pub-page .pub-header {
+    text-align: center;
+    margin-bottom: 2.25rem;
+  }
+  .pub-page .pub-badge {
+    display: inline-block;
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 0.25rem 0.7rem;
+    border-radius: 0.3rem;
+    margin-bottom: 0.9rem;
+  }
+  .pub-page .pub-title {
+    font-size: 2rem;
+    line-height: 1.25;
+    font-weight: 600;
+    margin: 0 auto 0.9rem;
+    max-width: 52rem;
+  }
+  .pub-page .pub-authors {
+    font-size: 1.05rem;
+    margin-bottom: 0.25rem;
+  }
+  .pub-page .pub-authors .me {
+    border-bottom: 1px solid currentColor;
+  }
+  .pub-page .pub-affiliations,
+  .pub-page .pub-venue {
+    color: var(--global-text-color-light);
+    font-size: 0.92rem;
+    margin-bottom: 0.2rem;
+  }
+  .pub-page .pub-venue {
+    font-style: italic;
+  }
+  .pub-page .pub-award {
+    display: inline-block;
+    margin-top: 0.6rem;
+    padding: 0.3rem 0.8rem;
+    border: 1px solid var(--global-highlight-color, #b5651d);
+    border-radius: 2rem;
+    font-weight: 600;
+    font-size: 0.92rem;
+  }
+  .pub-page .pub-links {
+    margin-top: 1.1rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  .pub-page .pub-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--global-text-color);
+    border: 1px solid var(--global-text-color);
+    border-radius: 2rem;
+    padding: 0.3rem 0.95rem;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+  .pub-page .pub-links a:hover {
+    color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+  }
+  .pub-page .pub-tldr {
+    background: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.5rem;
+    padding: 1rem 1.25rem;
+    margin: 0 0 2rem;
+    font-size: 1.02rem;
+  }
+  .pub-page .pub-tldr strong:first-child {
+    color: var(--global-theme-color);
+  }
+  .pub-page article h2 {
+    font-size: 1.45rem;
+    font-weight: 600;
+    margin-top: 2.5rem;
+    margin-bottom: 0.9rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+  .pub-page article h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+  }
+  .pub-page figure {
+    margin: 1.25rem 0;
+  }
+  .pub-page figure img,
+  .pub-page figure video {
+    max-width: 100%;
+    height: auto;
+  }
+  .pub-page img.pub-figure-white {
+    background: #fff;
+  }
+  .pub-page .caption,
+  .pub-page figcaption {
+    color: var(--global-text-color-light);
+    font-size: 0.875rem;
+    text-align: center;
+    margin-top: 0.5rem;
+  }
+  .pub-page .pub-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+  .pub-page .pub-row > * {
+    flex: 1 1 260px;
+    min-width: 0;
+  }
+  .pub-page .pub-row > .pub-narrow {
+    flex: 0 1 300px;
+  }
+  .pub-page .pub-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 1.5rem 0;
+  }
+  .pub-page .pub-stat {
+    flex: 1 1 150px;
+    text-align: center;
+    padding: 1rem 0.5rem;
+    background: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.5rem;
+  }
+  .pub-page .pub-stat .num {
+    display: block;
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--global-theme-color);
+  }
+  .pub-page .pub-stat .label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+    margin-top: 0.35rem;
+  }
+  .pub-page .pub-table-wrap {
+    overflow-x: auto;
+    margin: 1.25rem 0;
+  }
+  .pub-page table.pub-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 0.88rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .pub-page table.pub-table th,
+  .pub-page table.pub-table td {
+    padding: 0.35rem 0.6rem;
+    border-bottom: 1px solid var(--global-divider-color);
+    text-align: center;
+    white-space: nowrap;
+  }
+  .pub-page table.pub-table th:first-child,
+  .pub-page table.pub-table td:first-child {
+    text-align: left;
+  }
+  .pub-page table.pub-table thead th {
+    border-bottom: 2px solid var(--global-text-color-light);
+    font-weight: 600;
+  }
+  .pub-page table.pub-table thead tr + tr th:first-child {
+    text-align: center;
+  }
+  .pub-page table.pub-table tr.group td {
+    font-weight: 600;
+    font-style: italic;
+    color: var(--global-text-color-light);
+    padding-top: 0.7rem;
+  }
+  .pub-page table.pub-table tr.ours td {
+    background: var(--global-card-bg-color);
+    font-weight: 600;
+  }
+  .pub-page table.pub-table caption {
+    caption-side: bottom;
+    color: var(--global-text-color-light);
+    font-size: 0.85rem;
+    text-align: center;
+    padding-top: 0.5rem;
+  }
+  .pub-page .pub-video-embed {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    margin: 1.25rem 0 0.5rem;
+  }
+  .pub-page .pub-video-embed iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 0.5rem;
+  }
+  .pub-page .pub-poster-actions {
+    text-align: center;
+    margin-top: 0.75rem;
+  }
+  .pub-page .pub-poster-actions a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--global-text-color);
+    border: 1px solid var(--global-text-color);
+    border-radius: 2rem;
+    padding: 0.3rem 0.95rem;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+  .pub-page .pub-poster-actions a:hover {
+    color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+  }
+  .pub-page .pub-back {
+    margin-top: 2.5rem;
+    font-size: 0.95rem;
+  }
+  @media (max-width: 576px) {
+    .pub-page .pub-title {
+      font-size: 1.55rem;
+    }
+  }
+</style> <div class="post pub-page"> <header class="pub-header"> <span class="pub-badge" style="background-color: #b31b1b">arXiv 2026</span> <h1 class="pub-title">Latent World Models with Monotone Planning Costs for Image-Goal Navigation</h1> <p class="pub-authors"><span class="me">Amirhosein Chahe</span>, Siwei Cai, <a href="https://zhourobotics.github.io/" rel="external nofollow noopener" target="_blank">Lifeng Zhou</a></p> <p class="pub-affiliations">Drexel University, Philadelphia, PA</p> <p class="pub-venue">arXiv preprint arXiv:2608.09073, 2026</p> <div class="pub-links"> <a href="https://arxiv.org/pdf/2608.09073" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Paper</a> <a href="https://arxiv.org/abs/2608.09073" target="_blank" rel="noopener noreferrer"><i class="ai ai-arxiv"></i> arXiv</a> </div> </header> <div class="pub-tldr"> <strong>TL;DR</strong> For planning, a world model needs more than accurate predictions: its cost has to rank candidate plans correctly. We train a latent world model on a frozen DINO encoder so that its cost rises with how far a plan strays, which gives state-of-the-art image-goal navigation on GNM and zero-shot deployment on a real robot.</div> <article> <h2 id="why-the-planning-cost-matters">Why the planning cost matters</h2> <p>In image-goal navigation the robot must reach a place shown in a reference image. A latent world model lets it imagine where each candidate action sequence leads, and a sampling-based planner such as the Cross-Entropy Method (CEM) picks the best one. We define the planning cost as the <strong>cosine distance between the predicted final embedding and the goal embedding</strong>.</p> <p>Accurate prediction alone is not enough. If the cost does not <strong>rank</strong> candidate action sequences correctly, the planner is misled. A latent world model for model predictive control needs two properties:</p> <ul> <li> <strong>Rollout consistency:</strong> predictions stay accurate when the model is conditioned on its own previous outputs, as it is during planning.</li> <li> <strong>A monotone cost landscape:</strong> action sequences that stray further from a goal-reaching plan receive higher cost.</li> </ul> <h2 id="method">Method</h2> <p>The model has a <strong>frozen DINO-family encoder</strong> (DINOv2 or DINOv3) and a trainable <strong>AdaLN ViT predictor</strong> that rolls out future patch embeddings conditioned on actions. We train it with two complementary objectives:</p> <ol> <li> <strong>Autoregressive rollout loss.</strong> Instead of teacher forcing, the predictor is unrolled on its own outputs, so training matches the multi-step, self-conditioned regime used during CEM planning. A counter-curriculum gradually lengthens the rollout horizon.</li> <li> <strong>Monotone Cost Ranking (MCR) loss.</strong> We perturb the ground-truth actions at increasing noise levels and require candidates that are farther from the ground-truth trajectory to receive a proportionally higher planning cost, with a pairwise margin-ranking loss.</li> </ol> <div> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/publications/latent-world-models/overview-480.webp 480w,/assets/img/publications/latent-world-models/overview-800.webp 800w,/assets/img/publications/latent-world-models/overview-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/publications/latent-world-models/overview.png" class="img-fluid rounded z-depth-1 pub-figure-white" width="100%" height="auto" alt="Architecture with frozen encoder, autoregressive predictor and rollout loss, and cost maps of DINO-WM and our model" data-zoomable="" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> <figcaption class="caption">Top: a frozen DINO encoder maps the observation to patch features, and the predictor rolls out H steps in latent space, trained with the rollout loss. Bottom: the MCR loss reshapes the planning-cost landscape from non-monotone (DINO-WM, left) to monotone (ours, right).</figcaption> </figure> </div> <p>We also tried <strong>InfoNCE-based action-contrastive training</strong>. Contrary to our expectation, temporal-permutation negatives distort the latent geometry that CEM relies on and degrade planning, a useful negative result.</p> <h2 id="results">Results</h2> <p>On the GNM navigation benchmark, our model outperforms <strong>Navigation World Models (NWM)</strong>, <strong>DINO-WM</strong>, <strong>OmniVLA</strong> and <strong>NoMaD</strong>. It reaches state-of-the-art image-goal navigation and reduces orientation error by <strong>2.7×</strong> compared with the same-encoder DINO-WM baseline.</p> <div class="pub-stats"> <div class="pub-stat"> <span class="num">7.63°</span><span class="label">average orientation error, best of all methods</span> </div> <div class="pub-stat"> <span class="num">2.7×</span><span class="label">lower orientation error than DINO-WM (same encoder)</span> </div> <div class="pub-stat"> <span class="num">Zero-shot</span><span class="label">on a Clearpath Husky, indoors and outdoors</span> </div> </div> <div class="pub-table-wrap"> <table class="pub-table"> <thead> <tr> <th>Method</th> <th>AOE (°)</th> <th>MAOE (°)</th> <th>ADE (m)</th> <th>MADE (m)</th> </tr> </thead> <tbody> <tr class="group"><td colspan="5">Reactive policies</td></tr> <tr> <td>OmniVLA (image goal)</td> <td>7.73</td> <td>11.58</td> <td>0.94</td> <td>1.72</td> </tr> <tr> <td>OmniVLA (language goal)</td> <td>10.94</td> <td>17.31</td> <td>1.29</td> <td>2.46</td> </tr> <tr> <td>NoMaD (goal-conditioned)</td> <td>9.09</td> <td>14.20</td> <td><strong>0.88</strong></td> <td>1.67</td> </tr> <tr class="group"><td colspan="5">World-model planners</td></tr> <tr> <td>NWM (pixel space)</td> <td>14.57</td> <td>26.57</td> <td>1.04</td> <td>1.72</td> </tr> <tr> <td>DINO-WM (DINOv2)</td> <td>20.27</td> <td>30.14</td> <td>3.47</td> <td>6.25</td> </tr> <tr> <td>DINO-WM (DINOv3)</td> <td>21.82</td> <td>32.34</td> <td>2.09</td> <td>3.69</td> </tr> <tr class="ours"> <td>Ours, MCR (DINOv3)</td> <td>8.54</td> <td>12.22</td> <td>1.17</td> <td>1.91</td> </tr> <tr class="ours"> <td>Ours, MCR (DINOv2)</td> <td><strong>7.63</strong></td> <td><strong>11.11</strong></td> <td>0.99</td> <td><strong>1.64</strong></td> </tr> </tbody> <caption>GNM test split (K = 6 steps). AOE / MAOE: average and worst-case heading error; ADE / MADE: average and worst-case displacement error. Lower is better.</caption> </table> </div> <div> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/publications/latent-world-models/qualitative-480.webp 480w,/assets/img/publications/latent-world-models/qualitative-800.webp 800w,/assets/img/publications/latent-world-models/qualitative-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/publications/latent-world-models/qualitative.png" class="img-fluid rounded z-depth-1 pub-figure-white" width="100%" height="auto" alt="Start and goal images and trajectory comparison of all methods" data-zoomable="" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> <figcaption class="caption">A held-out example: from the start (a) and goal (b) images, each method plans a trajectory (c). Our MCR model tracks the ground-truth path most closely.</figcaption> </figure> </div> <h3 id="what-each-ingredient-contributes">What each ingredient contributes</h3> <p>Each training stage helps, and MCR gives the largest and most consistent gain, while action-contrastive training hurts. Results with the DINOv2 encoder:</p> <div class="pub-table-wrap"> <table class="pub-table"> <thead> <tr> <th>Training recipe</th> <th>AOE (°)</th> <th>MAOE (°)</th> <th>ADE (m)</th> <th>MADE (m)</th> </tr> </thead> <tbody> <tr> <td>Teacher forcing (TF)</td> <td>12.10</td> <td>18.55</td> <td>3.28</td> <td>5.57</td> </tr> <tr> <td>TF + MCR</td> <td>10.66</td> <td>16.51</td> <td>3.23</td> <td>5.44</td> </tr> <tr> <td>Rollout loss (Base)</td> <td>9.12</td> <td>13.29</td> <td>1.12</td> <td>1.83</td> </tr> <tr class="ours"> <td>Base + MCR</td> <td><strong>7.63</strong></td> <td><strong>11.11</strong></td> <td><strong>0.99</strong></td> <td><strong>1.64</strong></td> </tr> <tr> <td>Base + action-contrastive (ACT)</td> <td>13.80</td> <td>21.08</td> <td>1.58</td> <td>2.69</td> </tr> <tr> <td>ACT + MCR</td> <td>10.33</td> <td>15.50</td> <td>1.41</td> <td>2.31</td> </tr> </tbody> </table> </div> <h2 id="real-robot-deployment">Real-robot deployment</h2> <p>We deploy the model <strong>zero-shot</strong> on a Clearpath Husky A200 running ROS 2 Nav2: neither our model nor OmniVLA is trained or fine-tuned on the deployment environments or on data from this robot. Given the current observation and a goal image, the model outputs navigation waypoints. Our world model follows goal-directed paths in unseen indoor and outdoor environments, and its final views match the goal more closely.</p> <div> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/publications/latent-world-models/real_robot-480.webp 480w,/assets/img/publications/latent-world-models/real_robot-800.webp 800w,/assets/img/publications/latent-world-models/real_robot-1400.webp 1400w," type="image/webp" sizes="95vw"></source> <img src="/assets/img/publications/latent-world-models/real_robot.jpg" class="img-fluid rounded z-depth-1 pub-figure-white" width="100%" height="auto" alt="Zero-shot real-world rollouts of OmniVLA and our world model outdoors and indoors" data-zoomable="" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </picture> <figcaption class="caption">Zero-shot real-world rollouts outdoors and indoors. For each scenario, the top row is OmniVLA and the bottom row is our world model.</figcaption> </figure> </div> <p><strong>Limitations.</strong> The real-world evaluation is concentrated on static or low-traffic environments; highly dynamic scenes with many moving agents remain future work.</p> <h2 id="citation">Citation</h2> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">chahe2026latent</span><span class="p">,</span>
+  <span class="na">title</span>   <span class="p">=</span> <span class="s">{Latent World Models with Monotone Planning Costs for Image-Goal Navigation}</span><span class="p">,</span>
+  <span class="na">author</span>  <span class="p">=</span> <span class="s">{Chahe, Amirhosein and Cai, Siwei and Zhou, Lifeng}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{arXiv preprint arXiv:2608.09073}</span><span class="p">,</span>
+  <span class="na">year</span>    <span class="p">=</span> <span class="s">{2026}</span>
+<span class="p">}</span></code></pre></figure> </article> <p class="pub-back"> <a href="/publications/"><i class="fa-solid fa-arrow-left"></i> All publications</a> </p> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Amirhosein Chahe. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with the <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "about",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-publications",
+          title: "publications",
+          description: "Publications in reverse chronological order.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "Download the PDF version with the icon on the right.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "news-received-the-seaman-award-from-the-college-of-engineering-at-drexel-university-for-outstanding-academic-and-research-achievements",
+          title: 'Received the Seaman Award from the College of Engineering at Drexel University for...',
+          description: "",
+          section: "News",},{id: "news-our-paper-dynamic-adversarial-attacks-on-autonomous-driving-systems-was-presented-at-rss-2024-in-delft-the-netherlands",
+          title: 'Our paper Dynamic Adversarial Attacks on Autonomous Driving Systems was presented at RSS...',
+          description: "",
+          section: "News",},{id: "news-trophy-query3d-received-the-best-paper-award-at-the-llvm-ad-workshop-at-wacv-2025",
+          title: '<img class="emoji" title=":trophy:" alt=":trophy:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f3c6.png" height="20" width="20"> Query3D received the Best Paper Award at the LLVM-AD Workshop at WACV...',
+          description: "",
+          section: "News",},{id: "news-reasondrive-on-reasoning-enhanced-small-vlms-for-driving-vqa-was-accepted-to-the-cvpr-2025-workshops-code-and-data-are-on-github",
+          title: 'ReasonDrive, on reasoning-enhanced small VLMs for driving VQA, was accepted to the CVPR...',
+          description: "",
+          section: "News",},{id: "news-started-a-summer-research-internship-at-honda-research-institute-usa-working-on-planning-aware-occlusion-reasoning-with-vision-language-models",
+          title: 'Started a summer research internship at Honda Research Institute USA, working on planning-aware...',
+          description: "",
+          section: "News",},{id: "news-pijepa-which-warm-starts-world-model-planning-with-a-vla-policy-prior-for-language-conditioned-navigation-was-accepted-to-the-cvpr-2026-workshops-code-is-on-github",
+          title: 'PiJEPA, which warm-starts world-model planning with a VLA policy prior for language-conditioned navigation,...',
+          description: "",
+          section: "News",},{id: "news-back-at-honda-research-institute-usa-for-a-second-summer-distilling-a-large-driving-model-into-a-compact-one-step-vision-language-policy-for-the-nvidia-alpasim-closed-loop-challenge",
+          title: 'Back at Honda Research Institute USA for a second summer, distilling a large...',
+          description: "",
+          section: "News",},{id: "news-tada-what-s-hidden-matters-on-identifying-planning-critical-occluded-agents-with-vlms-was-accepted-to-iros-2026",
+          title: '<img class="emoji" title=":tada:" alt=":tada:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f389.png" height="20" width="20"> What’s Hidden Matters, on identifying planning-critical occluded agents with VLMs, was accepted...',
+          description: "",
+          section: "News",},{id: "news-new-preprint-latent-world-models-with-monotone-planning-costs-for-image-goal-navigation-state-of-the-art-image-goal-navigation-on-gnm-plus-zero-shot-deployment-on-a-clearpath-husky",
+          title: 'New preprint: Latent World Models with Monotone Planning Costs for Image-Goal Navigation. State-of-the-art...',
+          description: "",
+          section: "News",},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%61%63%34%34%36%32@%64%72%65%78%65%6C.%65%64%75", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=MeK_1LUAAAAJ", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/AmirhoseinCh", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/amirhoseinchahe", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/Amirhosein_Chahe_CV.pdf", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>
