@@ -26,6 +26,9 @@ links:
   - name: Video
     url: https://www.youtube.com/watch?v=Wh2sPYpWczQ
     icon: fa-brands fa-youtube
+  - name: Slides
+    url: /assets/pdf/slides/dynamic_adversarial_attacks_rss2024_slides.pdf
+    icon: fa-solid fa-person-chalkboard
 tldr: >-
   An adversarial patch does not have to sit on its target. We display optimized patches on a screen carried by
   another moving vehicle, make an autonomous robot car's detector read a "go" sign as "stop", and so change which
@@ -154,3 +157,11 @@ Dynamic patches clearly outperform static and printed patches at turning other s
 ## Conclusion
 
 We introduced dynamic adversarial patches displayed on moving vehicles, built SIT-Net to model the screen-to-camera gap, and showed high attack success against autonomous robots in real-world tests across backgrounds and lighting conditions. Future work will develop real-time defenses that make autonomous driving systems more robust to such attacks.
+
+## Talk slides
+
+Presented at Robotics: Science and Systems (RSS) 2024 (Delft, the Netherlands). Scroll or use the buttons to move between slides; click a slide to enlarge it.
+
+<div>
+{% include slide_gallery.liquid id="rss-slides" dir="assets/img/publications/dynamic-adversarial-attacks/slides" count=14 title="Dynamic Adversarial Attacks RSS 2024 talk" pdf="/assets/pdf/slides/dynamic_adversarial_attacks_rss2024_slides.pdf" %}
+</div>

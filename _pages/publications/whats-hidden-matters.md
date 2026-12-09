@@ -25,6 +25,9 @@ links:
   - name: Poster
     url: /assets/pdf/posters/whats_hidden_matters_iros2026_poster.pdf
     icon: fa-solid fa-image
+  - name: Slides
+    url: /assets/pdf/slides/whats_hidden_matters_iros2026_slides.pdf
+    icon: fa-solid fa-person-chalkboard
   - name: Project website
     url: https://amirhoseinch.github.io/whats-hidden-matters/
     icon: fa-solid fa-globe
@@ -178,6 +181,14 @@ Same models, same validation set; the only difference is which hidden agent is a
 - **Limitations:** the dataset is limited to nuScenes, with its urban bias and long tail, and GPT-5 annotations may carry the annotator's biases.
 - **Applications:** allocating perception and multi-agent resources where they matter, and safer, more natural driving behavior.
 - **Next:** multi-agent occlusion reasoning, integrating the VLM with a planner, and generalization across datasets.
+
+## Talk slides
+
+Scroll or use the buttons to move between slides; click a slide to enlarge it.
+
+<div>
+{% include slide_gallery.liquid id="iros-slides" dir="assets/img/publications/whats-hidden-matters/slides" count=14 title="What's Hidden Matters talk" pdf="/assets/pdf/slides/whats_hidden_matters_iros2026_slides.pdf" %}
+</div>
 
 ## Poster
 

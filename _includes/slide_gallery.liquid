@@ -1,0 +1,31 @@
+{%- comment -%}
+  Swipeable gallery of talk slides for a publication page (styles live in _layouts/publication.liquid).
+  Parameters:
+    id     unique element id for the gallery
+    dir    folder holding slide-01.jpg, slide-02.jpg, ... (for example assets/img/publications/query3d/slides)
+    count  number of slides
+    title  talk name, used in each slide's alt text
+    pdf    optional path of the slides PDF, shown as a download button
+{%- endcomment -%}
+<div class="pub-carousel-wrap">
+  <div class="pub-carousel" id="{{ include.id }}">
+    {% for i in (1..include.count) %}
+      {% if i < 10 %}{% assign slide_num = i | prepend: '0' %}{% else %}{% assign slide_num = i | append: '' %}{% endif %}
+      {% assign slide_path = include.dir | append: '/slide-' | append: slide_num | append: '.jpg' %}
+      {% capture slide_caption %}Slide {{ i }} of {{ include.count }}{% endcapture %}
+      {% capture slide_alt %}{{ include.title }}, slide {{ i }}{% endcapture %}
+      <div class="pub-slide">
+        {% include figure.liquid path=slide_path class="img-fluid rounded z-depth-1" zoomable=true alt=slide_alt caption=slide_caption %}
+      </div>
+    {% endfor %}
+  </div>
+  <div class="pub-carousel-nav">
+    <button type="button" aria-label="Previous slide" onclick="var c = document.getElementById('{{ include.id }}'); c.scrollBy({ left: -c.clientWidth, behavior: 'smooth' });"><i class="fa-solid fa-chevron-left"></i> Previous</button>
+    <button type="button" aria-label="Next slide" onclick="var c = document.getElementById('{{ include.id }}'); c.scrollBy({ left: c.clientWidth, behavior: 'smooth' });">Next <i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+</div>
+{% if include.pdf %}
+  <div class="pub-poster-actions">
+    <a href="{{ include.pdf | relative_url }}"><i class="fa-solid fa-file-pdf"></i> Download slides (PDF)</a>
+  </div>
+{% endif %}

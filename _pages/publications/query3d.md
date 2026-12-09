@@ -124,23 +124,6 @@ Integrating LLMs with Language Embedded 3D Gaussians improves open-vocabulary ob
 
 Presented at the LLVM-AD Workshop, WACV 2025 (Tucson, Arizona). Scroll or use the buttons to move between slides; click a slide to enlarge it.
 
-<div class="pub-carousel-wrap">
-<div class="pub-carousel" id="query3d-slides">
-{% for i in (1..12) %}
-  {% if i < 10 %}{% assign slide_num = i | prepend: '0' %}{% else %}{% assign slide_num = i | append: '' %}{% endif %}
-  {% assign slide_path = 'assets/img/publications/query3d/slides/slide-' | append: slide_num | append: '.jpg' %}
-  {% capture slide_caption %}Slide {{ i }} of 12{% endcapture %}
-  {% capture slide_alt %}Query3D WACV 2025 talk, slide {{ i }}{% endcapture %}
-  <div class="pub-slide">
-  {% include figure.liquid path=slide_path class="img-fluid rounded z-depth-1" zoomable=true alt=slide_alt caption=slide_caption %}
-  </div>
-{% endfor %}
-</div>
-<div class="pub-carousel-nav">
-  <button type="button" aria-label="Previous slide" onclick="var c = document.getElementById('query3d-slides'); c.scrollBy({ left: -c.clientWidth, behavior: 'smooth' });"><i class="fa-solid fa-chevron-left"></i> Previous</button>
-  <button type="button" aria-label="Next slide" onclick="var c = document.getElementById('query3d-slides'); c.scrollBy({ left: c.clientWidth, behavior: 'smooth' });">Next <i class="fa-solid fa-chevron-right"></i></button>
-</div>
-</div>
-<div class="pub-poster-actions">
-  <a href="{{ '/assets/pdf/slides/query3d_wacvw2025_slides.pdf' | relative_url }}"><i class="fa-solid fa-file-pdf"></i> Download slides (PDF)</a>
+<div>
+{% include slide_gallery.liquid id="query3d-slides" dir="assets/img/publications/query3d/slides" count=12 title="Query3D WACV 2025 talk" pdf="/assets/pdf/slides/query3d_wacvw2025_slides.pdf" %}
 </div>
