@@ -184,10 +184,10 @@ Same models, same validation set; the only difference is which hidden agent is a
 
 ## Talk slides
 
-Scroll or use the buttons to move between slides; click a slide to enlarge it.
+Slides from the 3-minute talk at IROS 2026 (slides 8 to 11 are backup slides). Scroll or use the buttons to move between slides; click a slide to enlarge it.
 
 <div>
-{% include slide_gallery.liquid id="iros-slides" dir="assets/img/publications/whats-hidden-matters/slides" count=14 title="What's Hidden Matters talk" pdf="/assets/pdf/slides/whats_hidden_matters_iros2026_slides.pdf" %}
+{% include slide_gallery.liquid id="iros-slides" dir="assets/img/publications/whats-hidden-matters/slides" count=11 title="What's Hidden Matters IROS 2026 talk" pdf="/assets/pdf/slides/whats_hidden_matters_iros2026_slides.pdf" %}
 </div>
 
 ## Poster
