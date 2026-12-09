@@ -1,0 +1,301 @@
+---
+layout: default
+---
+{%- comment -%}
+  Layout for the one-page project summaries in _pages/publications/.
+  Front matter it reads:
+    title, venue_abbr (key in _data/venues.yml), venue, year,
+    authors (HTML), affiliations (HTML), award, links (list of {name, url, icon}),
+    tldr, bibtex.
+  The page body (Markdown/HTML) is the project write-up.
+{%- endcomment -%}
+{%- assign venue_color = site.data.venues[page.venue_abbr].color | default: 'var(--global-theme-color)' -%}
+<style>
+  .pub-page .pub-header {
+    text-align: center;
+    margin-bottom: 2.25rem;
+  }
+  .pub-page .pub-badge {
+    display: inline-block;
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 0.25rem 0.7rem;
+    border-radius: 0.3rem;
+    margin-bottom: 0.9rem;
+  }
+  .pub-page .pub-title {
+    font-size: 2rem;
+    line-height: 1.25;
+    font-weight: 600;
+    margin: 0 auto 0.9rem;
+    max-width: 52rem;
+  }
+  .pub-page .pub-authors {
+    font-size: 1.05rem;
+    margin-bottom: 0.25rem;
+  }
+  .pub-page .pub-authors .me {
+    border-bottom: 1px solid currentColor;
+  }
+  .pub-page .pub-affiliations,
+  .pub-page .pub-venue {
+    color: var(--global-text-color-light);
+    font-size: 0.92rem;
+    margin-bottom: 0.2rem;
+  }
+  .pub-page .pub-venue {
+    font-style: italic;
+  }
+  .pub-page .pub-award {
+    display: inline-block;
+    margin-top: 0.6rem;
+    padding: 0.3rem 0.8rem;
+    border: 1px solid var(--global-highlight-color, #b5651d);
+    border-radius: 2rem;
+    font-weight: 600;
+    font-size: 0.92rem;
+  }
+  .pub-page .pub-links {
+    margin-top: 1.1rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  .pub-page .pub-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--global-text-color);
+    border: 1px solid var(--global-text-color);
+    border-radius: 2rem;
+    padding: 0.3rem 0.95rem;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+  .pub-page .pub-links a:hover {
+    color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+  }
+  .pub-page .pub-tldr {
+    background: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.5rem;
+    padding: 1rem 1.25rem;
+    margin: 0 0 2rem;
+    font-size: 1.02rem;
+  }
+  .pub-page .pub-tldr strong:first-child {
+    color: var(--global-theme-color);
+  }
+  .pub-page article h2 {
+    font-size: 1.45rem;
+    font-weight: 600;
+    margin-top: 2.5rem;
+    margin-bottom: 0.9rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+  .pub-page article h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+  }
+  .pub-page figure {
+    margin: 1.25rem 0;
+  }
+  .pub-page figure img,
+  .pub-page figure video {
+    max-width: 100%;
+    height: auto;
+  }
+  .pub-page img.pub-figure-white {
+    background: #fff;
+  }
+  .pub-page .caption,
+  .pub-page figcaption {
+    color: var(--global-text-color-light);
+    font-size: 0.875rem;
+    text-align: center;
+    margin-top: 0.5rem;
+  }
+  .pub-page .pub-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+  .pub-page .pub-row > * {
+    flex: 1 1 260px;
+    min-width: 0;
+  }
+  .pub-page .pub-row > .pub-narrow {
+    flex: 0 1 300px;
+  }
+  .pub-page .pub-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 1.5rem 0;
+  }
+  .pub-page .pub-stat {
+    flex: 1 1 150px;
+    text-align: center;
+    padding: 1rem 0.5rem;
+    background: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.5rem;
+  }
+  .pub-page .pub-stat .num {
+    display: block;
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--global-theme-color);
+  }
+  .pub-page .pub-stat .label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+    margin-top: 0.35rem;
+  }
+  .pub-page .pub-table-wrap {
+    overflow-x: auto;
+    margin: 1.25rem 0;
+  }
+  .pub-page table.pub-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 0.88rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .pub-page table.pub-table th,
+  .pub-page table.pub-table td {
+    padding: 0.35rem 0.6rem;
+    border-bottom: 1px solid var(--global-divider-color);
+    text-align: center;
+    white-space: nowrap;
+  }
+  .pub-page table.pub-table th:first-child,
+  .pub-page table.pub-table td:first-child {
+    text-align: left;
+  }
+  .pub-page table.pub-table thead th {
+    border-bottom: 2px solid var(--global-text-color-light);
+    font-weight: 600;
+  }
+  .pub-page table.pub-table thead tr + tr th:first-child {
+    text-align: center;
+  }
+  .pub-page table.pub-table tr.group td {
+    font-weight: 600;
+    font-style: italic;
+    color: var(--global-text-color-light);
+    padding-top: 0.7rem;
+  }
+  .pub-page table.pub-table tr.ours td {
+    background: var(--global-card-bg-color);
+    font-weight: 600;
+  }
+  .pub-page table.pub-table caption {
+    caption-side: bottom;
+    color: var(--global-text-color-light);
+    font-size: 0.85rem;
+    text-align: center;
+    padding-top: 0.5rem;
+  }
+  .pub-page .pub-video-embed {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    margin: 1.25rem 0 0.5rem;
+  }
+  .pub-page .pub-video-embed iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 0.5rem;
+  }
+  .pub-page .pub-poster-actions {
+    text-align: center;
+    margin-top: 0.75rem;
+  }
+  .pub-page .pub-poster-actions a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--global-text-color);
+    border: 1px solid var(--global-text-color);
+    border-radius: 2rem;
+    padding: 0.3rem 0.95rem;
+    font-size: 0.9rem;
+    text-decoration: none;
+  }
+  .pub-page .pub-poster-actions a:hover {
+    color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+  }
+  .pub-page .pub-back {
+    margin-top: 2.5rem;
+    font-size: 0.95rem;
+  }
+  @media (max-width: 576px) {
+    .pub-page .pub-title {
+      font-size: 1.55rem;
+    }
+  }
+</style>
+
+<div class="post pub-page">
+  <header class="pub-header">
+    {% if page.venue_abbr %}
+      <span class="pub-badge" style="background-color: {{ venue_color }}">{{ page.venue_abbr }} {{ page.year }}</span>
+    {% endif %}
+    <h1 class="pub-title">{{ page.title }}</h1>
+    {% if page.authors %}<p class="pub-authors">{{ page.authors }}</p>{% endif %}
+    {% if page.affiliations %}<p class="pub-affiliations">{{ page.affiliations }}</p>{% endif %}
+    {% if page.venue %}<p class="pub-venue">{{ page.venue }}</p>{% endif %}
+    {% if page.award %}
+      <p class="pub-award"><i class="fa-solid fa-trophy"></i> {{ page.award }}</p>
+    {% endif %}
+    {% if page.links %}
+      <div class="pub-links">
+        {% for link in page.links %}
+          {%- assign link_first_char = link.url | slice: 0 -%}
+          {%- if link.url contains '://' -%}
+            {%- assign link_href = link.url -%}
+            {%- assign link_external = true -%}
+          {%- elsif link_first_char == '#' -%}
+            {%- assign link_href = link.url -%}
+            {%- assign link_external = false -%}
+          {%- else -%}
+            {%- assign link_href = link.url | relative_url -%}
+            {%- assign link_external = false -%}
+          {%- endif %}
+          <a href="{{ link_href }}" {% if link_external %}target="_blank" rel="noopener noreferrer"{% endif %}>{% if link.icon %}<i class="{{ link.icon }}"></i>{% endif %} {{ link.name }}</a>
+        {% endfor %}
+      </div>
+    {% endif %}
+  </header>
+
+  {% if page.tldr %}
+    <div class="pub-tldr"><strong>TL;DR</strong> {{ page.tldr }}</div>
+  {% endif %}
+
+  <article>
+    {{ content }}
+
+    {% if page.bibtex %}
+      <h2 id="citation">Citation</h2>
+      {% highlight bibtex %}{{ page.bibtex | strip }}{% endhighlight %}
+    {% endif %}
+  </article>
+
+  <p class="pub-back">
+    <a href="{{ '/publications/' | relative_url }}"><i class="fa-solid fa-arrow-left"></i> All publications</a>
+  </p>
+</div>

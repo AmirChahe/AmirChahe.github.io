@@ -13,6 +13,8 @@ Every push to `main` runs the **Deploy site** GitHub Action, which builds the si
 | Bio, photo caption, home layout | `_pages/about.md`                                                             |
 | Profile photo                   | `assets/img/prof_pic.jpg`                                                     |
 | Publications                    | `_bibliography/papers.bib` (thumbnails in `assets/img/publication_preview/`)  |
+| Publication project pages       | `_pages/publications/<slug>.md` (figures in `assets/img/publications/<slug>/`) |
+| Posters                         | `assets/pdf/posters/` (linked with the `poster` field in `papers.bib`)        |
 | News on the home page           | add a file to `_news/` (copy an existing one and change `date` and the text)  |
 | Web CV (`/cv/`)                 | `_data/cv.yml`                                                                |
 | Downloadable CV PDF             | `assets/pdf/Amirhosein_Chahe_CV.pdf`                                          |
@@ -30,6 +32,11 @@ Besides the usual BibTeX fields, `papers.bib` supports these al-folio fields:
 - `arxiv`, `pdf`, `html`, `code`, `website`, `video`, `poster`, `slides` – link buttons
 - `abstract`, `bibtex_show = {true}` – expandable abstract and BibTeX
 - `award`, `award_name` – award button
+- `project_page` – path of the paper's project page (for example `/publications/query3d/`); links the title and adds a "Project" button
+
+### Publication project pages
+
+Each paper has a one-page summary in `_pages/publications/`. Copy an existing page to add one. Its front matter sets the header (`title`, `venue_abbr`, `year`, `venue`, `authors`, `affiliations`, `award`), the link buttons (`links`), the `tldr` box and the `bibtex` block; the body is the write-up in Markdown, with figures added through `{% include figure.liquid %}`. The layout is `_layouts/publication.liquid`.
 
 ## Local preview (optional)
 
