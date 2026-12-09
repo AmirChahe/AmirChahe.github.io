@@ -261,6 +261,40 @@
     color: var(--global-theme-color);
     border-color: var(--global-theme-color);
   }
+  .pub-page .pub-carousel {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding-bottom: 0.25rem;
+  }
+  .pub-page .pub-carousel > .pub-slide {
+    flex: 0 0 100%;
+    scroll-snap-align: center;
+  }
+  .pub-page .pub-carousel figure {
+    margin: 0;
+  }
+  .pub-page .pub-carousel-nav {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 0.6rem;
+  }
+  .pub-page .pub-carousel-nav button {
+    color: var(--global-text-color);
+    background: transparent;
+    border: 1px solid var(--global-text-color);
+    border-radius: 2rem;
+    padding: 0.25rem 0.9rem;
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+  .pub-page .pub-carousel-nav button:hover {
+    color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+  }
   .pub-page .pub-back {
     margin-top: 2.5rem;
     font-size: 0.95rem;
